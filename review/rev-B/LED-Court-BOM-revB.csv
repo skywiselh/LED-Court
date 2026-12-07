@@ -1,0 +1,49 @@
+Qty,References,Part or value,Manufacturer or specification,KiCad footprint,Datasheet,Supplier
+4,"U21, U23, U33, U40",SN74LS00N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls00,https://www.mouser.com/c/?q=SN74LS00N
+2,"U8, U36",SN74LS02N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls02,https://www.mouser.com/c/?q=SN74LS02N
+1,U3,SN74LS04N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls04,https://www.mouser.com/c/?q=SN74LS04N
+1,U2,SN74LS06N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls06,https://www.mouser.com/c/?q=SN74LS06N
+2,"U14, U24",SN74LS10N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls10,https://www.mouser.com/c/?q=SN74LS10N
+5,"U38-U39, U41-U43",SN74LS145N,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls145,https://www.mouser.com/c/?q=SN74LS145N
+1,U1,SN74LS14N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls14,https://www.mouser.com/c/?q=SN74LS14N
+2,"U12, U18",SN74LS157N,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls157,https://www.mouser.com/c/?q=SN74LS157N
+5,"U4-U6, U29, U31",SN74LS161AN,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls161a,https://www.mouser.com/c/?q=SN74LS161AN
+5,"U15, U17, U26-U28",SN74LS169BN,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls169b,https://www.mouser.com/c/?q=SN74LS169BN
+1,U9,SN74LS174N,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls174,https://www.mouser.com/c/?q=SN74LS174N
+2,"U11, U25",SN74LS20N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls20,https://www.mouser.com/c/?q=SN74LS20N
+3,"U19, U35, U37",SN74LS283N,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls283,https://www.mouser.com/c/?q=SN74LS283N
+3,"U10, U16, U20",SN74LS32N,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls32,https://www.mouser.com/c/?q=SN74LS32N
+2,"U30, U32",SN74LS47N,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls47,https://www.mouser.com/c/?q=SN74LS47N
+2,"U7, U22",SN74LS74AN,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls74a,https://www.mouser.com/c/?q=SN74LS74AN
+1,U34,SN74LS85N,"Texas Instruments, plastic DIP",Package_DIP:DIP-16_W7.62mm,https://www.ti.com/lit/gpn/sn74ls85,https://www.mouser.com/c/?q=SN74LS85N
+1,U13,SN74LS86AN,"Texas Instruments, plastic DIP",Package_DIP:DIP-14_W7.62mm,https://www.ti.com/lit/gpn/sn74ls86a,https://www.mouser.com/c/?q=SN74LS86AN
+384,D2-D385,WP7113SURDK,Kingbright,LED_THT:LED_D5.0mm,https://www.kingbrightusa.com/images/catalog/SPEC/WP7113SURDK.pdf,https://www.digikey.com/en/products/detail/kingbright/WP7113SURDK/16602177
+2,DS1-DS2,SA56-11SURKWA,Kingbright,Court:SA56-11SURKWA,https://www.kingbrightusa.com/images/catalog/SPEC/SA56-11SURKWA.pdf,https://www.digikey.com/en/products/detail/kingbright/SA56-11SURKWA/4098451
+17,Q1-Q17,2N3906,"onsemi, TO-92, E-B-C",Package_TO_SOT_THT:TO-92_Inline,https://www.onsemi.com/pdf/datasheet/2n3906-d.pdf,https://www.mouser.com/c/?q=onsemi%202N3906
+1,D1,1N5817,"Vishay or equivalent, Schottky DO-41",Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal,https://www.vishay.com/docs/88525/1n5817.pdf,
+6,"R5, R8, R10, R12, R14-R15",10k,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+17,"R2, R31, R34, R37, R40, R43, R46, R49, R52, R55, R58, R61, R64, R67, R70, R73, R76",1k,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+5,"R6-R7, R9, R11, R13",220,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+24,R78-R101,240,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+1,R3,330,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+16,"R32, R35, R38, R41, R44, R47, R50, R53, R56, R59, R62, R65, R68, R71, R74, R77",4.7k,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+14,R16-R29,470,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+18,"R1, R4, R30, R33, R36, R39, R42, R45, R48, R51, R54, R57, R60, R63, R66, R69, R72, R75",680,"Axial metal film, 1%, 0.25 W",Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,
+43,C9-C51,100 nF,"Through-hole ceramic, 25 V or higher, 2.50 mm pitch",Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,,
+1,C1,56 nF,"Through-hole film, 5% preferred, 25 V or higher, 5 mm pitch",Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2,,
+4,C3-C6,2.2 uF,"Radial aluminum electrolytic, 10 V or higher; match footprint and lead spacing",Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,,
+2,"C2, C7",47 uF,"Radial aluminum electrolytic, 10 V or higher; match footprint and lead spacing",Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,,
+1,C8,470 uF,"Radial aluminum electrolytic, 10 V or higher; match footprint and lead spacing",Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,,
+1,J1,PANEL / 7-pin,Through-hole hardware; match footprint,Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical,,
+1,J2,5 V REGULATED IN,Through-hole hardware; match footprint,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,
+1,TP6,+5V,Through-hole hardware; match footprint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,,
+1,TP2,GAME_CLK,Through-hole hardware; match footprint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,,
+1,TP7,GND,Through-hole hardware; match footprint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,,
+1,TP1,MASTER,Through-hole hardware; match footprint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,,
+1,TP5,PLAY,Through-hole hardware; match footprint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,,
+1,TP4,RUN,Through-hole hardware; match footprint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,,
+1,TP3,SHOW,Through-hole hardware; match footprint,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,,
+5,External J1,Momentary SPST-NO,Four directions and reset. Use dry contacts to ground.,External,,
+1,External J1,Maintained SPST,Solo mode. Use a dry contact to ground.,External,,
+1,External J1,Harness or receptacle,"7-way, 2.54 mm pitch; match J1.",External,,
+1,External J2,DC power supply,"5.0 V regulated, 2 A rated.",External,,
