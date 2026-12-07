@@ -1,0 +1,2202 @@
+Reference,Part or value,Pin,Net,Drawing section,Function or location
+U1,SN74LS14N,1,/Timing and reset/OSC_RC,timing,RC oscillator
+U1,SN74LS14N,2,MASTER,timing,RC oscillator
+U1,SN74LS14N,3,/Timing and reset/RESET_RC,timing,RC oscillator
+U1,SN74LS14N,4,/Timing and reset/RESET_INVERTED,timing,RC oscillator
+U1,SN74LS14N,5,/Timing and reset/RESET_INVERTED,timing,RC oscillator
+U1,SN74LS14N,6,RESET_N,timing,RC oscillator
+U1,SN74LS14N,7,GND,power,RC oscillator
+U1,SN74LS14N,8,/Panel controls/BTN_L_UP,controls,RC oscillator
+U1,SN74LS14N,9,/Panel controls/RC_L_UP,controls,RC oscillator
+U1,SN74LS14N,10,/Panel controls/BTN_L_DN,controls,RC oscillator
+U1,SN74LS14N,11,/Panel controls/RC_L_DN,controls,RC oscillator
+U1,SN74LS14N,12,/Panel controls/BTN_R_UP,controls,RC oscillator
+U1,SN74LS14N,13,/Panel controls/RC_R_UP,controls,RC oscillator
+U1,SN74LS14N,14,+5V,power,RC oscillator
+U2,SN74LS06N,1,MASTER,timing,RC oscillator
+U2,SN74LS06N,2,/Timing and reset/OSC_OC,timing,RC oscillator
+U2,SN74LS06N,3,/Column selection/L_PADDLE_PIXEL,pixels,RC oscillator
+U2,SN74LS06N,4,COL_SINK0,pixels,RC oscillator
+U2,SN74LS06N,5,/Column selection/R_PADDLE_PIXEL,pixels,RC oscillator
+U2,SN74LS06N,6,COL_SINK23,pixels,RC oscillator
+U2,SN74LS06N,7,GND,power,RC oscillator
+U2,SN74LS06N,8,NC,power,RC oscillator
+U2,SN74LS06N,9,GND,power,RC oscillator
+U2,SN74LS06N,10,NC,power,RC oscillator
+U2,SN74LS06N,11,GND,power,RC oscillator
+U2,SN74LS06N,12,NC,power,RC oscillator
+U2,SN74LS06N,13,GND,power,RC oscillator
+U2,SN74LS06N,14,+5V,power,RC oscillator
+Q1,2N3906,1,+5V,timing,RC oscillator
+Q1,2N3906,2,/Timing and reset/OSC_BASE,timing,RC oscillator
+Q1,2N3906,3,/Timing and reset/OSC_CHARGE,timing,RC oscillator
+R1,680,1,/Timing and reset/OSC_OC,timing,RC oscillator
+R1,680,2,/Timing and reset/OSC_BASE,timing,RC oscillator
+R2,1k,1,+5V,timing,RC oscillator
+R2,1k,2,/Timing and reset/OSC_BASE,timing,RC oscillator
+R3,330,1,/Timing and reset/OSC_CHARGE,timing,RC oscillator
+R3,330,2,/Timing and reset/OSC_RC,timing,RC oscillator
+R4,680,1,/Timing and reset/OSC_RC,timing,RC oscillator
+R4,680,2,GND,timing,RC oscillator
+C1,56 nF,1,/Timing and reset/OSC_RC,timing,Clock speed set
+C1,56 nF,2,GND,timing,Clock speed set
+TP1,MASTER,1,MASTER,timing,RC oscillator
+R5,10k,1,+5V,timing,Reset filter
+R5,10k,2,/Timing and reset/RESET_RC,timing,Reset filter
+C2,47 uF,1,/Timing and reset/RESET_RC,timing,Reset filter
+C2,47 uF,2,GND,timing,Reset filter
+D1,1N5817,1,+5V,timing,Power-off discharge
+D1,1N5817,2,/Timing and reset/RESET_RC,timing,Power-off discharge
+R6,220,1,RESET_SW,timing,Reset filter
+R6,220,2,/Timing and reset/RESET_RC,timing,Reset filter
+U3,SN74LS161AN,1,RESET_N,timing,Master bits 0-3
+U3,SN74LS161AN,2,MASTER,timing,Master bits 0-3
+U3,SN74LS161AN,3,GND,timing,Master bits 0-3
+U3,SN74LS161AN,4,GND,timing,Master bits 0-3
+U3,SN74LS161AN,5,GND,timing,Master bits 0-3
+U3,SN74LS161AN,6,GND,timing,Master bits 0-3
+U3,SN74LS161AN,7,+5V,timing,Master bits 0-3
+U3,SN74LS161AN,8,GND,timing,Master bits 0-3
+U3,SN74LS161AN,9,+5V,timing,Master bits 0-3
+U3,SN74LS161AN,10,+5V,timing,Master bits 0-3
+U3,SN74LS161AN,11,ROW_ADDR1,timing,Master bits 0-3
+U3,SN74LS161AN,12,ROW_ADDR0,timing,Master bits 0-3
+U3,SN74LS161AN,13,/Timing and reset/PH1,timing,Master bits 0-3
+U3,SN74LS161AN,14,NC,timing,Master bits 0-3
+U3,SN74LS161AN,15,/Timing and reset/CARRY4,timing,Master bits 0-3
+U3,SN74LS161AN,16,+5V,timing,Master bits 0-3
+U4,SN74LS161AN,1,RESET_N,timing,Master bits 4-7
+U4,SN74LS161AN,2,MASTER,timing,Master bits 4-7
+U4,SN74LS161AN,3,GND,timing,Master bits 4-7
+U4,SN74LS161AN,4,GND,timing,Master bits 4-7
+U4,SN74LS161AN,5,GND,timing,Master bits 4-7
+U4,SN74LS161AN,6,GND,timing,Master bits 4-7
+U4,SN74LS161AN,7,+5V,timing,Master bits 4-7
+U4,SN74LS161AN,8,GND,timing,Master bits 4-7
+U4,SN74LS161AN,9,+5V,timing,Master bits 4-7
+U4,SN74LS161AN,10,/Timing and reset/CARRY4,timing,Master bits 4-7
+U4,SN74LS161AN,11,NC,timing,Master bits 4-7
+U4,SN74LS161AN,12,NC,timing,Master bits 4-7
+U4,SN74LS161AN,13,ROW_ADDR3,timing,Master bits 4-7
+U4,SN74LS161AN,14,ROW_ADDR2,timing,Master bits 4-7
+U4,SN74LS161AN,15,/Timing and reset/CARRY8,timing,Master bits 4-7
+U4,SN74LS161AN,16,+5V,timing,Master bits 4-7
+U5,SN74LS161AN,1,RESET_N,timing,Master bits 8-11
+U5,SN74LS161AN,2,MASTER,timing,Master bits 8-11
+U5,SN74LS161AN,3,GND,timing,Master bits 8-11
+U5,SN74LS161AN,4,GND,timing,Master bits 8-11
+U5,SN74LS161AN,5,GND,timing,Master bits 8-11
+U5,SN74LS161AN,6,GND,timing,Master bits 8-11
+U5,SN74LS161AN,7,+5V,timing,Master bits 8-11
+U5,SN74LS161AN,8,GND,timing,Master bits 8-11
+U5,SN74LS161AN,9,+5V,timing,Master bits 8-11
+U5,SN74LS161AN,10,/Timing and reset/CARRY8,timing,Master bits 8-11
+U5,SN74LS161AN,11,NC,timing,Master bits 8-11
+U5,SN74LS161AN,12,NC,timing,Master bits 8-11
+U5,SN74LS161AN,13,GAME_CLK,timing,Master bits 8-11
+U5,SN74LS161AN,14,NC,timing,Master bits 8-11
+U5,SN74LS161AN,15,NC,timing,Master bits 8-11
+U5,SN74LS161AN,16,+5V,timing,Master bits 8-11
+TP2,GAME_CLK,1,GAME_CLK,timing,Scan dividers
+U6,SN74LS04N,1,/Timing and reset/PH1,timing,Blanking and reset release
+U6,SN74LS04N,2,/Timing and reset/PH1_N,timing,Blanking and reset release
+U6,SN74LS04N,3,MASTER,controls,Blanking and reset release
+U6,SN74LS04N,4,/Panel controls/MASTER_N,controls,Blanking and reset release
+U6,SN74LS04N,5,/Paddles and opponent/AI_TRACK_N,paddles,Blanking and reset release
+U6,SN74LS04N,6,/Paddles and opponent/AI_TRACK,paddles,Blanking and reset release
+U6,SN74LS04N,7,GND,power,Blanking and reset release
+U6,SN74LS04N,8,/Paddles and opponent/L_UP_N,paddles,Blanking and reset release
+U6,SN74LS04N,9,L_UP,paddles,Blanking and reset release
+U6,SN74LS04N,10,/Paddles and opponent/L_DN_N,paddles,Blanking and reset release
+U6,SN74LS04N,11,L_DN,paddles,Blanking and reset release
+U6,SN74LS04N,12,/Paddles and opponent/LP0_N,paddles,Blanking and reset release
+U6,SN74LS04N,13,LP0,paddles,Blanking and reset release
+U6,SN74LS04N,14,+5V,power,Blanking and reset release
+U7,SN74LS74AN,1,RESET_N,timing,Blanking and reset release
+U7,SN74LS74AN,2,/Timing and reset/PH1_N,timing,Blanking and reset release
+U7,SN74LS74AN,3,MASTER,timing,Blanking and reset release
+U7,SN74LS74AN,4,+5V,timing,Blanking and reset release
+U7,SN74LS74AN,5,SHOW,timing,Blanking and reset release
+U7,SN74LS74AN,6,NC,timing,Blanking and reset release
+U7,SN74LS74AN,7,GND,power,Blanking and reset release
+U7,SN74LS74AN,8,NC,timing,Blanking and reset release
+U7,SN74LS74AN,9,/Timing and reset/RESET_STAGE,timing,Blanking and reset release
+U7,SN74LS74AN,10,+5V,timing,Blanking and reset release
+U7,SN74LS74AN,11,GAME_CLK,timing,Blanking and reset release
+U7,SN74LS74AN,12,+5V,timing,Blanking and reset release
+U7,SN74LS74AN,13,RESET_N,timing,Blanking and reset release
+U7,SN74LS74AN,14,+5V,power,Blanking and reset release
+U8,SN74LS74AN,1,RESET_N,timing,Blanking and reset release
+U8,SN74LS74AN,2,/Timing and reset/RESET_STAGE,timing,Blanking and reset release
+U8,SN74LS74AN,3,GAME_CLK,timing,Blanking and reset release
+U8,SN74LS74AN,4,+5V,timing,Blanking and reset release
+U8,SN74LS74AN,5,RUN,timing,Blanking and reset release
+U8,SN74LS74AN,6,NC,timing,Blanking and reset release
+U8,SN74LS74AN,7,GND,power,Blanking and reset release
+U8,SN74LS74AN,8,/Timing and reset/PHYS_PHASE_N,timing,Blanking and reset release
+U8,SN74LS74AN,9,PHYS_PHASE,timing,Blanking and reset release
+U8,SN74LS74AN,10,+5V,timing,Blanking and reset release
+U8,SN74LS74AN,11,GAME_CLK,timing,Blanking and reset release
+U8,SN74LS74AN,12,/Timing and reset/PHYS_PHASE_N,timing,Blanking and reset release
+U8,SN74LS74AN,13,RUN,timing,Blanking and reset release
+U8,SN74LS74AN,14,+5V,power,Blanking and reset release
+TP3,SHOW,1,SHOW,timing,Blanking and reset release
+TP4,RUN,1,RUN,timing,Blanking and reset release
+U9,SN74LS86AN,1,PHYS_PHASE,timing,Game cadence
+U9,SN74LS86AN,2,/Timing and reset/AI_DIV,timing,Game cadence
+U9,SN74LS86AN,3,/Timing and reset/AI_DIV_D,timing,Game cadence
+U9,SN74LS86AN,4,DX,ball,Game cadence
+U9,SN74LS86AN,5,AT_SIDE,ball,Game cadence
+U9,SN74LS86AN,6,/Ball motion/X_UP,ball,Game cadence
+U9,SN74LS86AN,7,GND,power,Game cadence
+U9,SN74LS86AN,8,/Ball motion/DX_NEXT,ball,Game cadence
+U9,SN74LS86AN,9,DX,ball,Game cadence
+U9,SN74LS86AN,10,/Ball motion/DX_TOGGLE,ball,Game cadence
+U9,SN74LS86AN,11,NC,power,Game cadence
+U9,SN74LS86AN,12,GND,power,Game cadence
+U9,SN74LS86AN,13,GND,power,Game cadence
+U9,SN74LS86AN,14,+5V,power,Game cadence
+U10,SN74LS74AN,1,RUN,timing,Game cadence
+U10,SN74LS74AN,2,/Timing and reset/AI_DIV_D,timing,Game cadence
+U10,SN74LS74AN,3,GAME_CLK,timing,Game cadence
+U10,SN74LS74AN,4,+5V,timing,Game cadence
+U10,SN74LS74AN,5,/Timing and reset/AI_DIV,timing,Game cadence
+U10,SN74LS74AN,6,NC,timing,Game cadence
+U10,SN74LS74AN,7,GND,power,Game cadence
+U10,SN74LS74AN,8,NC,ball,Game cadence
+U10,SN74LS74AN,9,DX,ball,Game cadence
+U10,SN74LS74AN,10,RUN,ball,Game cadence
+U10,SN74LS74AN,11,GAME_CLK,ball,Game cadence
+U10,SN74LS74AN,12,/Ball motion/DX_NEXT,ball,Game cadence
+U10,SN74LS74AN,13,+5V,ball,Game cadence
+U10,SN74LS74AN,14,+5V,power,Game cadence
+U11,SN74LS08N,1,/Timing and reset/AI_DIV,timing,Game cadence
+U11,SN74LS08N,2,/Timing and reset/PHYS_PHASE_N,timing,Game cadence
+U11,SN74LS08N,3,AI_PHASE,timing,Game cadence
+U11,SN74LS08N,4,/Paddles and opponent/AI_TRACK,paddles,Game cadence
+U11,SN74LS08N,5,R_ABOVE,paddles,Game cadence
+U11,SN74LS08N,6,/Paddles and opponent/AI_UP,paddles,Game cadence
+U11,SN74LS08N,7,GND,power,Game cadence
+U11,SN74LS08N,8,/Paddles and opponent/AI_DN,paddles,Game cadence
+U11,SN74LS08N,9,/Paddles and opponent/AI_TRACK,paddles,Game cadence
+U11,SN74LS08N,10,R_BELOW,paddles,Game cadence
+U11,SN74LS08N,11,BALL_STEP,ball,Game cadence
+U11,SN74LS08N,12,PLAY,ball,Game cadence
+U11,SN74LS08N,13,PHYS_PHASE,ball,Game cadence
+U11,SN74LS08N,14,+5V,power,Game cadence
+J1,PANEL / 7-pin,1,/Panel controls/SW_L_UP,controls,External switches to pin 7
+J1,PANEL / 7-pin,2,/Panel controls/SW_L_DN,controls,External switches to pin 7
+J1,PANEL / 7-pin,3,/Panel controls/SW_R_UP,controls,External switches to pin 7
+J1,PANEL / 7-pin,4,/Panel controls/SW_R_DN,controls,External switches to pin 7
+J1,PANEL / 7-pin,5,/Panel controls/SW_SOLO,controls,External switches to pin 7
+J1,PANEL / 7-pin,6,RESET_SW,controls,External switches to pin 7
+J1,PANEL / 7-pin,7,GND,controls,External switches to pin 7
+R7,220,1,/Panel controls/SW_L_UP,controls,L_UP
+R7,220,2,/Panel controls/RC_L_UP,controls,L_UP
+R8,10k,1,+5V,controls,L_UP
+R8,10k,2,/Panel controls/RC_L_UP,controls,L_UP
+C3,2.2 uF,1,/Panel controls/RC_L_UP,controls,L_UP
+C3,2.2 uF,2,GND,controls,L_UP
+R9,220,1,/Panel controls/SW_L_DN,controls,L_DN
+R9,220,2,/Panel controls/RC_L_DN,controls,L_DN
+R10,10k,1,+5V,controls,L_DN
+R10,10k,2,/Panel controls/RC_L_DN,controls,L_DN
+C4,2.2 uF,1,/Panel controls/RC_L_DN,controls,L_DN
+C4,2.2 uF,2,GND,controls,L_DN
+R11,220,1,/Panel controls/SW_R_UP,controls,R_UP
+R11,220,2,/Panel controls/RC_R_UP,controls,R_UP
+R12,10k,1,+5V,controls,R_UP
+R12,10k,2,/Panel controls/RC_R_UP,controls,R_UP
+C5,2.2 uF,1,/Panel controls/RC_R_UP,controls,R_UP
+C5,2.2 uF,2,GND,controls,R_UP
+R13,220,1,/Panel controls/SW_R_DN,controls,R_DN
+R13,220,2,/Panel controls/RC_R_DN,controls,R_DN
+R14,10k,1,+5V,controls,R_DN
+R14,10k,2,/Panel controls/RC_R_DN,controls,R_DN
+C6,2.2 uF,1,/Panel controls/RC_R_DN,controls,R_DN
+C6,2.2 uF,2,GND,controls,R_DN
+U12,SN74LS14N,1,/Panel controls/RC_R_DN,controls,Switches and filters
+U12,SN74LS14N,2,/Panel controls/BTN_R_DN,controls,Switches and filters
+U12,SN74LS14N,3,/Panel controls/RC_SOLO,controls,Switches and filters
+U12,SN74LS14N,4,/Panel controls/BTN_SOLO,controls,Switches and filters
+U12,SN74LS14N,5,GND,power,Switches and filters
+U12,SN74LS14N,6,NC,power,Switches and filters
+U12,SN74LS14N,7,GND,power,Switches and filters
+U12,SN74LS14N,8,NC,power,Switches and filters
+U12,SN74LS14N,9,GND,power,Switches and filters
+U12,SN74LS14N,10,NC,power,Switches and filters
+U12,SN74LS14N,11,GND,power,Switches and filters
+U12,SN74LS14N,12,NC,power,Switches and filters
+U12,SN74LS14N,13,GND,power,Switches and filters
+U12,SN74LS14N,14,+5V,power,Switches and filters
+R15,220,1,/Panel controls/SW_SOLO,controls,SOLO
+R15,220,2,/Panel controls/RC_SOLO,controls,SOLO
+R16,10k,1,+5V,controls,SOLO
+R16,10k,2,/Panel controls/RC_SOLO,controls,SOLO
+C7,2.2 uF,1,/Panel controls/RC_SOLO,controls,SOLO
+C7,2.2 uF,2,GND,controls,SOLO
+U13,SN74LS174N,1,RESET_N,controls,Input sampling stage 1
+U13,SN74LS174N,2,/Panel controls/SAMPLE_L_UP,controls,Input sampling stage 1
+U13,SN74LS174N,3,/Panel controls/BTN_L_UP,controls,Input sampling stage 1
+U13,SN74LS174N,4,/Panel controls/BTN_L_DN,controls,Input sampling stage 1
+U13,SN74LS174N,5,/Panel controls/SAMPLE_L_DN,controls,Input sampling stage 1
+U13,SN74LS174N,6,/Panel controls/BTN_R_UP,controls,Input sampling stage 1
+U13,SN74LS174N,7,/Panel controls/SAMPLE_R_UP,controls,Input sampling stage 1
+U13,SN74LS174N,8,GND,controls,Input sampling stage 1
+U13,SN74LS174N,9,/Panel controls/MASTER_N,controls,Input sampling stage 1
+U13,SN74LS174N,10,/Panel controls/SAMPLE_R_DN,controls,Input sampling stage 1
+U13,SN74LS174N,11,/Panel controls/BTN_R_DN,controls,Input sampling stage 1
+U13,SN74LS174N,12,/Panel controls/SAMPLE_SOLO,controls,Input sampling stage 1
+U13,SN74LS174N,13,/Panel controls/BTN_SOLO,controls,Input sampling stage 1
+U13,SN74LS174N,14,GND,controls,Input sampling stage 1
+U13,SN74LS174N,15,NC,controls,Input sampling stage 1
+U13,SN74LS174N,16,+5V,controls,Input sampling stage 1
+U14,SN74LS174N,1,RESET_N,controls,Input sampling stage 2
+U14,SN74LS174N,2,L_UP,controls,Input sampling stage 2
+U14,SN74LS174N,3,/Panel controls/SAMPLE_L_UP,controls,Input sampling stage 2
+U14,SN74LS174N,4,/Panel controls/SAMPLE_L_DN,controls,Input sampling stage 2
+U14,SN74LS174N,5,L_DN,controls,Input sampling stage 2
+U14,SN74LS174N,6,/Panel controls/SAMPLE_R_UP,controls,Input sampling stage 2
+U14,SN74LS174N,7,R_UP,controls,Input sampling stage 2
+U14,SN74LS174N,8,GND,controls,Input sampling stage 2
+U14,SN74LS174N,9,/Panel controls/MASTER_N,controls,Input sampling stage 2
+U14,SN74LS174N,10,R_DN,controls,Input sampling stage 2
+U14,SN74LS174N,11,/Panel controls/SAMPLE_R_DN,controls,Input sampling stage 2
+U14,SN74LS174N,12,SOLO,controls,Input sampling stage 2
+U14,SN74LS174N,13,/Panel controls/SAMPLE_SOLO,controls,Input sampling stage 2
+U14,SN74LS174N,14,GND,controls,Input sampling stage 2
+U14,SN74LS174N,15,NC,controls,Input sampling stage 2
+U14,SN74LS174N,16,+5V,controls,Input sampling stage 2
+U15,SN74LS32N,1,BX3,paddles,Opponent and mode
+U15,SN74LS32N,2,BX4,paddles,Opponent and mode
+U15,SN74LS32N,3,/Paddles and opponent/RIGHT_HALF,paddles,Opponent and mode
+U15,SN74LS32N,4,/Paddle contact/L_ABOVE,contact,Opponent and mode
+U15,SN74LS32N,5,/Paddle contact/L_BELOW,contact,Opponent and mode
+U15,SN74LS32N,6,/Paddle contact/L_MISS_Y,contact,Opponent and mode
+U15,SN74LS32N,7,GND,power,Opponent and mode
+U15,SN74LS32N,8,/Paddle contact/R_MISS_Y,contact,Opponent and mode
+U15,SN74LS32N,9,R_ABOVE,contact,Opponent and mode
+U15,SN74LS32N,10,R_BELOW,contact,Opponent and mode
+U15,SN74LS32N,11,/Ball motion/DOWN_OR_BOTTOM_HIT,ball,Opponent and mode
+U15,SN74LS32N,12,/Ball motion/DY,ball,Opponent and mode
+U15,SN74LS32N,13,/Ball motion/AIM_BOTTOM,ball,Opponent and mode
+U15,SN74LS32N,14,+5V,power,Opponent and mode
+U16,SN74LS10N,1,/Paddles and opponent/RIGHT_HALF,paddles,Opponent and mode
+U16,SN74LS10N,2,DX,paddles,Opponent and mode
+U16,SN74LS10N,3,L_UP,paddles,Opponent and mode
+U16,SN74LS10N,4,/Paddles and opponent/L_DN_N,paddles,Opponent and mode
+U16,SN74LS10N,5,/Paddles and opponent/L_AT_ZERO_N,paddles,Opponent and mode
+U16,SN74LS10N,6,/Paddles and opponent/L_UP_OK_N,paddles,Opponent and mode
+U16,SN74LS10N,7,GND,power,Opponent and mode
+U16,SN74LS10N,8,/Paddles and opponent/L_DN_OK_N,paddles,Opponent and mode
+U16,SN74LS10N,9,L_DN,paddles,Opponent and mode
+U16,SN74LS10N,10,/Paddles and opponent/L_UP_N,paddles,Opponent and mode
+U16,SN74LS10N,11,/Paddles and opponent/L_AT_12_N,paddles,Opponent and mode
+U16,SN74LS10N,12,/Paddles and opponent/AI_TRACK_N,paddles,Opponent and mode
+U16,SN74LS10N,13,AI_PHASE,paddles,Opponent and mode
+U16,SN74LS10N,14,+5V,power,Opponent and mode
+U17,SN74LS157N,1,SOLO,paddles,Opponent and mode
+U17,SN74LS157N,2,R_UP,paddles,Opponent and mode
+U17,SN74LS157N,3,/Paddles and opponent/AI_UP,paddles,Opponent and mode
+U17,SN74LS157N,4,/Paddles and opponent/RIGHT_UP,paddles,Opponent and mode
+U17,SN74LS157N,5,R_DN,paddles,Opponent and mode
+U17,SN74LS157N,6,/Paddles and opponent/AI_DN,paddles,Opponent and mode
+U17,SN74LS157N,7,/Paddles and opponent/RIGHT_DN,paddles,Opponent and mode
+U17,SN74LS157N,8,GND,paddles,Opponent and mode
+U17,SN74LS157N,9,NC,paddles,Opponent and mode
+U17,SN74LS157N,10,GND,paddles,Opponent and mode
+U17,SN74LS157N,11,GND,paddles,Opponent and mode
+U17,SN74LS157N,12,NC,paddles,Opponent and mode
+U17,SN74LS157N,13,GND,paddles,Opponent and mode
+U17,SN74LS157N,14,GND,paddles,Opponent and mode
+U17,SN74LS157N,15,GND,paddles,Opponent and mode
+U17,SN74LS157N,16,+5V,paddles,Opponent and mode
+U18,SN74LS04N,1,LP1,paddles,Left paddle
+U18,SN74LS04N,2,/Paddles and opponent/LP1_N,paddles,Left paddle
+U18,SN74LS04N,3,LP2,paddles,Left paddle
+U18,SN74LS04N,4,/Paddles and opponent/LP2_N,paddles,Left paddle
+U18,SN74LS04N,5,LP3,paddles,Left paddle
+U18,SN74LS04N,6,/Paddles and opponent/LP3_N,paddles,Left paddle
+U18,SN74LS04N,7,GND,power,Left paddle
+U18,SN74LS04N,8,/Paddles and opponent/RIGHT_UP_N,paddles,Left paddle
+U18,SN74LS04N,9,/Paddles and opponent/RIGHT_UP,paddles,Left paddle
+U18,SN74LS04N,10,/Paddles and opponent/RIGHT_DN_N,paddles,Left paddle
+U18,SN74LS04N,11,/Paddles and opponent/RIGHT_DN,paddles,Left paddle
+U18,SN74LS04N,12,/Paddles and opponent/RP0_N,paddles,Left paddle
+U18,SN74LS04N,13,RP0,paddles,Left paddle
+U18,SN74LS04N,14,+5V,power,Left paddle
+U19,SN74LS20N,1,/Paddles and opponent/LP0_N,paddles,Left paddle
+U19,SN74LS20N,2,/Paddles and opponent/LP1_N,paddles,Left paddle
+U19,SN74LS20N,3,NC,power,Left paddle
+U19,SN74LS20N,4,/Paddles and opponent/LP2_N,paddles,Left paddle
+U19,SN74LS20N,5,/Paddles and opponent/LP3_N,paddles,Left paddle
+U19,SN74LS20N,6,/Paddles and opponent/L_AT_ZERO_N,paddles,Left paddle
+U19,SN74LS20N,7,GND,power,Left paddle
+U19,SN74LS20N,8,/Paddles and opponent/R_AT_ZERO_N,paddles,Left paddle
+U19,SN74LS20N,9,/Paddles and opponent/RP0_N,paddles,Left paddle
+U19,SN74LS20N,10,/Paddles and opponent/RP1_N,paddles,Left paddle
+U19,SN74LS20N,11,NC,power,Left paddle
+U19,SN74LS20N,12,/Paddles and opponent/RP2_N,paddles,Left paddle
+U19,SN74LS20N,13,/Paddles and opponent/RP3_N,paddles,Left paddle
+U19,SN74LS20N,14,+5V,power,Left paddle
+U20,SN74LS00N,1,LP2,paddles,Left paddle
+U20,SN74LS00N,2,LP3,paddles,Left paddle
+U20,SN74LS00N,3,/Paddles and opponent/L_AT_12_N,paddles,Left paddle
+U20,SN74LS00N,4,/Paddles and opponent/L_UP_OK_N,paddles,Left paddle
+U20,SN74LS00N,5,/Paddles and opponent/L_DN_OK_N,paddles,Left paddle
+U20,SN74LS00N,6,/Paddles and opponent/L_CAN_MOVE,paddles,Left paddle
+U20,SN74LS00N,7,GND,power,Left paddle
+U20,SN74LS00N,8,/Paddles and opponent/L_PAD_ENABLE_N,paddles,Left paddle
+U20,SN74LS00N,9,PLAY,paddles,Left paddle
+U20,SN74LS00N,10,/Paddles and opponent/L_CAN_MOVE,paddles,Left paddle
+U20,SN74LS00N,11,/Paddles and opponent/R_AT_12_N,paddles,Left paddle
+U20,SN74LS00N,12,RP2,paddles,Left paddle
+U20,SN74LS00N,13,RP3,paddles,Left paddle
+U20,SN74LS00N,14,+5V,power,Left paddle
+U21,SN74LS169BN,1,L_DN,paddles,L paddle top
+U21,SN74LS169BN,2,GAME_CLK,paddles,L paddle top
+U21,SN74LS169BN,3,GND,paddles,L paddle top
+U21,SN74LS169BN,4,+5V,paddles,L paddle top
+U21,SN74LS169BN,5,+5V,paddles,L paddle top
+U21,SN74LS169BN,6,GND,paddles,L paddle top
+U21,SN74LS169BN,7,GND,paddles,L paddle top
+U21,SN74LS169BN,8,GND,paddles,L paddle top
+U21,SN74LS169BN,9,RUN,paddles,L paddle top
+U21,SN74LS169BN,10,/Paddles and opponent/L_PAD_ENABLE_N,paddles,L paddle top
+U21,SN74LS169BN,11,LP3,paddles,L paddle top
+U21,SN74LS169BN,12,LP2,paddles,L paddle top
+U21,SN74LS169BN,13,LP1,paddles,L paddle top
+U21,SN74LS169BN,14,LP0,paddles,L paddle top
+U21,SN74LS169BN,15,NC,paddles,L paddle top
+U21,SN74LS169BN,16,+5V,paddles,L paddle top
+U22,SN74LS283N,1,L_END1,paddles,L paddle bottom
+U22,SN74LS283N,2,+5V,paddles,L paddle bottom
+U22,SN74LS283N,3,LP1,paddles,L paddle bottom
+U22,SN74LS283N,4,L_END0,paddles,L paddle bottom
+U22,SN74LS283N,5,LP0,paddles,L paddle bottom
+U22,SN74LS283N,6,+5V,paddles,L paddle bottom
+U22,SN74LS283N,7,GND,paddles,L paddle bottom
+U22,SN74LS283N,8,GND,paddles,L paddle bottom
+U22,SN74LS283N,9,NC,paddles,L paddle bottom
+U22,SN74LS283N,10,L_END3,paddles,L paddle bottom
+U22,SN74LS283N,11,GND,paddles,L paddle bottom
+U22,SN74LS283N,12,LP3,paddles,L paddle bottom
+U22,SN74LS283N,13,L_END2,paddles,L paddle bottom
+U22,SN74LS283N,14,LP2,paddles,L paddle bottom
+U22,SN74LS283N,15,GND,paddles,L paddle bottom
+U22,SN74LS283N,16,+5V,paddles,L paddle bottom
+U23,SN74LS04N,1,RP1,paddles,Right paddle
+U23,SN74LS04N,2,/Paddles and opponent/RP1_N,paddles,Right paddle
+U23,SN74LS04N,3,RP2,paddles,Right paddle
+U23,SN74LS04N,4,/Paddles and opponent/RP2_N,paddles,Right paddle
+U23,SN74LS04N,5,RP3,paddles,Right paddle
+U23,SN74LS04N,6,/Paddles and opponent/RP3_N,paddles,Right paddle
+U23,SN74LS04N,7,GND,power,Right paddle
+U23,SN74LS04N,8,/Paddle contact/DX_N,contact,Right paddle
+U23,SN74LS04N,9,DX,contact,Right paddle
+U23,SN74LS04N,10,/Paddle contact/BX1_N,contact,Right paddle
+U23,SN74LS04N,11,BX1,contact,Right paddle
+U23,SN74LS04N,12,/Paddle contact/BX2_N,contact,Right paddle
+U23,SN74LS04N,13,BX2,contact,Right paddle
+U23,SN74LS04N,14,+5V,power,Right paddle
+U24,SN74LS10N,1,/Paddles and opponent/RIGHT_UP,paddles,Right paddle
+U24,SN74LS10N,2,/Paddles and opponent/RIGHT_DN_N,paddles,Right paddle
+U24,SN74LS10N,3,/Paddles and opponent/RIGHT_DN,paddles,Right paddle
+U24,SN74LS10N,4,/Paddles and opponent/RIGHT_UP_N,paddles,Right paddle
+U24,SN74LS10N,5,/Paddles and opponent/R_AT_12_N,paddles,Right paddle
+U24,SN74LS10N,6,/Paddles and opponent/R_DN_OK_N,paddles,Right paddle
+U24,SN74LS10N,7,GND,power,Right paddle
+U24,SN74LS10N,8,/Paddle contact/TOWARD_LEFT_N,contact,Right paddle
+U24,SN74LS10N,9,/Paddle contact/LEFT_X_MASK_N_N,contact,Right paddle
+U24,SN74LS10N,10,BX0,contact,Right paddle
+U24,SN74LS10N,11,/Paddle contact/DX_N,contact,Right paddle
+U24,SN74LS10N,12,/Paddles and opponent/R_UP_OK_N,paddles,Right paddle
+U24,SN74LS10N,13,/Paddles and opponent/R_AT_ZERO_N,paddles,Right paddle
+U24,SN74LS10N,14,+5V,power,Right paddle
+U25,SN74LS00N,1,/Paddles and opponent/R_UP_OK_N,paddles,Right paddle
+U25,SN74LS00N,2,/Paddles and opponent/R_DN_OK_N,paddles,Right paddle
+U25,SN74LS00N,3,/Paddles and opponent/R_CAN_MOVE,paddles,Right paddle
+U25,SN74LS00N,4,PLAY,paddles,Right paddle
+U25,SN74LS00N,5,/Paddles and opponent/R_CAN_MOVE,paddles,Right paddle
+U25,SN74LS00N,6,/Paddles and opponent/R_PAD_ENABLE_N,paddles,Right paddle
+U25,SN74LS00N,7,GND,power,Right paddle
+U25,SN74LS00N,8,AT_SIDE,contact,Right paddle
+U25,SN74LS00N,9,/Paddle contact/TOWARD_LEFT_N,contact,Right paddle
+U25,SN74LS00N,10,/Paddle contact/TOWARD_RIGHT_N,contact,Right paddle
+U25,SN74LS00N,11,POINT,contact,Right paddle
+U25,SN74LS00N,12,/Paddle contact/POINT_L_N,contact,Right paddle
+U25,SN74LS00N,13,/Paddle contact/POINT_R_N,contact,Right paddle
+U25,SN74LS00N,14,+5V,power,Right paddle
+U26,SN74LS169BN,1,/Paddles and opponent/RIGHT_DN,paddles,R paddle top
+U26,SN74LS169BN,2,GAME_CLK,paddles,R paddle top
+U26,SN74LS169BN,3,GND,paddles,R paddle top
+U26,SN74LS169BN,4,+5V,paddles,R paddle top
+U26,SN74LS169BN,5,+5V,paddles,R paddle top
+U26,SN74LS169BN,6,GND,paddles,R paddle top
+U26,SN74LS169BN,7,GND,paddles,R paddle top
+U26,SN74LS169BN,8,GND,paddles,R paddle top
+U26,SN74LS169BN,9,RUN,paddles,R paddle top
+U26,SN74LS169BN,10,/Paddles and opponent/R_PAD_ENABLE_N,paddles,R paddle top
+U26,SN74LS169BN,11,RP3,paddles,R paddle top
+U26,SN74LS169BN,12,RP2,paddles,R paddle top
+U26,SN74LS169BN,13,RP1,paddles,R paddle top
+U26,SN74LS169BN,14,RP0,paddles,R paddle top
+U26,SN74LS169BN,15,NC,paddles,R paddle top
+U26,SN74LS169BN,16,+5V,paddles,R paddle top
+U27,SN74LS283N,1,R_END1,paddles,R paddle bottom
+U27,SN74LS283N,2,+5V,paddles,R paddle bottom
+U27,SN74LS283N,3,RP1,paddles,R paddle bottom
+U27,SN74LS283N,4,R_END0,paddles,R paddle bottom
+U27,SN74LS283N,5,RP0,paddles,R paddle bottom
+U27,SN74LS283N,6,+5V,paddles,R paddle bottom
+U27,SN74LS283N,7,GND,paddles,R paddle bottom
+U27,SN74LS283N,8,GND,paddles,R paddle bottom
+U27,SN74LS283N,9,NC,paddles,R paddle bottom
+U27,SN74LS283N,10,R_END3,paddles,R paddle bottom
+U27,SN74LS283N,11,GND,paddles,R paddle bottom
+U27,SN74LS283N,12,RP3,paddles,R paddle bottom
+U27,SN74LS283N,13,R_END2,paddles,R paddle bottom
+U27,SN74LS283N,14,RP2,paddles,R paddle bottom
+U27,SN74LS283N,15,GND,paddles,R paddle bottom
+U27,SN74LS283N,16,+5V,paddles,R paddle bottom
+U28,SN74LS85N,1,LP3,contact,Ball vs. paddle top
+U28,SN74LS85N,2,GND,contact,Ball vs. paddle top
+U28,SN74LS85N,3,+5V,contact,Ball vs. paddle top
+U28,SN74LS85N,4,GND,contact,Ball vs. paddle top
+U28,SN74LS85N,5,NC,contact,Ball vs. paddle top
+U28,SN74LS85N,6,L_TOP_EQ,contact,Ball vs. paddle top
+U28,SN74LS85N,7,/Paddle contact/L_ABOVE,contact,Ball vs. paddle top
+U28,SN74LS85N,8,GND,contact,Ball vs. paddle top
+U28,SN74LS85N,9,LP0,contact,Ball vs. paddle top
+U28,SN74LS85N,10,BY0,contact,Ball vs. paddle top
+U28,SN74LS85N,11,LP1,contact,Ball vs. paddle top
+U28,SN74LS85N,12,BY1,contact,Ball vs. paddle top
+U28,SN74LS85N,13,BY2,contact,Ball vs. paddle top
+U28,SN74LS85N,14,LP2,contact,Ball vs. paddle top
+U28,SN74LS85N,15,BY3,contact,Ball vs. paddle top
+U28,SN74LS85N,16,+5V,contact,Ball vs. paddle top
+U29,SN74LS85N,1,L_END3,contact,Ball vs. paddle bottom
+U29,SN74LS85N,2,GND,contact,Ball vs. paddle bottom
+U29,SN74LS85N,3,+5V,contact,Ball vs. paddle bottom
+U29,SN74LS85N,4,GND,contact,Ball vs. paddle bottom
+U29,SN74LS85N,5,/Paddle contact/L_BELOW,contact,Ball vs. paddle bottom
+U29,SN74LS85N,6,L_BOTTOM_EQ,contact,Ball vs. paddle bottom
+U29,SN74LS85N,7,NC,contact,Ball vs. paddle bottom
+U29,SN74LS85N,8,GND,contact,Ball vs. paddle bottom
+U29,SN74LS85N,9,L_END0,contact,Ball vs. paddle bottom
+U29,SN74LS85N,10,BY0,contact,Ball vs. paddle bottom
+U29,SN74LS85N,11,L_END1,contact,Ball vs. paddle bottom
+U29,SN74LS85N,12,BY1,contact,Ball vs. paddle bottom
+U29,SN74LS85N,13,BY2,contact,Ball vs. paddle bottom
+U29,SN74LS85N,14,L_END2,contact,Ball vs. paddle bottom
+U29,SN74LS85N,15,BY3,contact,Ball vs. paddle bottom
+U29,SN74LS85N,16,+5V,contact,Ball vs. paddle bottom
+U30,SN74LS85N,1,RP3,contact,Ball vs. paddle top
+U30,SN74LS85N,2,GND,contact,Ball vs. paddle top
+U30,SN74LS85N,3,+5V,contact,Ball vs. paddle top
+U30,SN74LS85N,4,GND,contact,Ball vs. paddle top
+U30,SN74LS85N,5,NC,contact,Ball vs. paddle top
+U30,SN74LS85N,6,R_TOP_EQ,contact,Ball vs. paddle top
+U30,SN74LS85N,7,R_ABOVE,contact,Ball vs. paddle top
+U30,SN74LS85N,8,GND,contact,Ball vs. paddle top
+U30,SN74LS85N,9,RP0,contact,Ball vs. paddle top
+U30,SN74LS85N,10,BY0,contact,Ball vs. paddle top
+U30,SN74LS85N,11,RP1,contact,Ball vs. paddle top
+U30,SN74LS85N,12,BY1,contact,Ball vs. paddle top
+U30,SN74LS85N,13,BY2,contact,Ball vs. paddle top
+U30,SN74LS85N,14,RP2,contact,Ball vs. paddle top
+U30,SN74LS85N,15,BY3,contact,Ball vs. paddle top
+U30,SN74LS85N,16,+5V,contact,Ball vs. paddle top
+U31,SN74LS85N,1,R_END3,contact,Ball vs. paddle bottom
+U31,SN74LS85N,2,GND,contact,Ball vs. paddle bottom
+U31,SN74LS85N,3,+5V,contact,Ball vs. paddle bottom
+U31,SN74LS85N,4,GND,contact,Ball vs. paddle bottom
+U31,SN74LS85N,5,R_BELOW,contact,Ball vs. paddle bottom
+U31,SN74LS85N,6,R_BOTTOM_EQ,contact,Ball vs. paddle bottom
+U31,SN74LS85N,7,NC,contact,Ball vs. paddle bottom
+U31,SN74LS85N,8,GND,contact,Ball vs. paddle bottom
+U31,SN74LS85N,9,R_END0,contact,Ball vs. paddle bottom
+U31,SN74LS85N,10,BY0,contact,Ball vs. paddle bottom
+U31,SN74LS85N,11,R_END1,contact,Ball vs. paddle bottom
+U31,SN74LS85N,12,BY1,contact,Ball vs. paddle bottom
+U31,SN74LS85N,13,BY2,contact,Ball vs. paddle bottom
+U31,SN74LS85N,14,R_END2,contact,Ball vs. paddle bottom
+U31,SN74LS85N,15,BY3,contact,Ball vs. paddle bottom
+U31,SN74LS85N,16,+5V,contact,Ball vs. paddle bottom
+U32,SN74LS04N,1,BX3,contact,Approach to end columns
+U32,SN74LS04N,2,BX3_N,contact,Approach to end columns
+U32,SN74LS04N,3,BX4,contact,Approach to end columns
+U32,SN74LS04N,4,BX4_N,contact,Approach to end columns
+U32,SN74LS04N,5,/Paddle contact/LEFT_X_MASK_N,contact,Approach to end columns
+U32,SN74LS04N,6,/Paddle contact/LEFT_X_MASK_N_N,contact,Approach to end columns
+U32,SN74LS04N,7,GND,power,Approach to end columns
+U32,SN74LS04N,8,TOWARD_LEFT,contact,Approach to end columns
+U32,SN74LS04N,9,/Paddle contact/TOWARD_LEFT_N,contact,Approach to end columns
+U32,SN74LS04N,10,/Paddle contact/RIGHT_X_MASK_N_N,contact,Approach to end columns
+U32,SN74LS04N,11,/Paddle contact/RIGHT_X_MASK_N,contact,Approach to end columns
+U32,SN74LS04N,12,/Paddle contact/BX0_N,contact,Approach to end columns
+U32,SN74LS04N,13,BX0,contact,Approach to end columns
+U32,SN74LS04N,14,+5V,power,Approach to end columns
+U33,SN74LS20N,1,/Paddle contact/BX1_N,contact,Approach to end columns
+U33,SN74LS20N,2,/Paddle contact/BX2_N,contact,Approach to end columns
+U33,SN74LS20N,3,NC,power,Approach to end columns
+U33,SN74LS20N,4,BX3_N,contact,Approach to end columns
+U33,SN74LS20N,5,BX4_N,contact,Approach to end columns
+U33,SN74LS20N,6,/Paddle contact/LEFT_X_MASK_N,contact,Approach to end columns
+U33,SN74LS20N,7,GND,power,Approach to end columns
+U33,SN74LS20N,8,/Paddle contact/RIGHT_X_MASK_N,contact,Approach to end columns
+U33,SN74LS20N,9,BX4,contact,Approach to end columns
+U33,SN74LS20N,10,BX3_N,contact,Approach to end columns
+U33,SN74LS20N,11,NC,power,Approach to end columns
+U33,SN74LS20N,12,BX2,contact,Approach to end columns
+U33,SN74LS20N,13,BX1,contact,Approach to end columns
+U33,SN74LS20N,14,+5V,power,Approach to end columns
+U34,SN74LS10N,1,/Paddle contact/RIGHT_X_MASK_N_N,contact,Approach to end columns
+U34,SN74LS10N,2,/Paddle contact/BX0_N,contact,Approach to end columns
+U34,SN74LS10N,3,BALL_STEP,contact,Approach to end columns
+U34,SN74LS10N,4,TOWARD_LEFT,contact,Approach to end columns
+U34,SN74LS10N,5,/Paddle contact/L_MISS_Y,contact,Approach to end columns
+U34,SN74LS10N,6,/Paddle contact/POINT_R_N,contact,Approach to end columns
+U34,SN74LS10N,7,GND,power,Approach to end columns
+U34,SN74LS10N,8,/Paddle contact/POINT_L_N,contact,Approach to end columns
+U34,SN74LS10N,9,BALL_STEP,contact,Approach to end columns
+U34,SN74LS10N,10,TOWARD_RIGHT,contact,Approach to end columns
+U34,SN74LS10N,11,/Paddle contact/R_MISS_Y,contact,Approach to end columns
+U34,SN74LS10N,12,/Paddle contact/TOWARD_RIGHT_N,contact,Approach to end columns
+U34,SN74LS10N,13,DX,contact,Approach to end columns
+U34,SN74LS10N,14,+5V,power,Approach to end columns
+U35,SN74LS04N,1,/Paddle contact/TOWARD_RIGHT_N,contact,Approach to end columns
+U35,SN74LS04N,2,TOWARD_RIGHT,contact,Approach to end columns
+U35,SN74LS04N,3,/Paddle contact/POINT_R_N,contact,Approach to end columns
+U35,SN74LS04N,4,POINT_R,contact,Approach to end columns
+U35,SN74LS04N,5,/Paddle contact/POINT_L_N,contact,Approach to end columns
+U35,SN74LS04N,6,POINT_L,contact,Approach to end columns
+U35,SN74LS04N,7,GND,power,Approach to end columns
+U35,SN74LS04N,8,/Paddle contact/RUN_N,contact,Approach to end columns
+U35,SN74LS04N,9,RUN,contact,Approach to end columns
+U35,SN74LS04N,10,/Ball motion/BALL_ENABLE_N,ball,Approach to end columns
+U35,SN74LS04N,11,BALL_STEP,ball,Approach to end columns
+U35,SN74LS04N,12,/Ball motion/POINT_N,ball,Approach to end columns
+U35,SN74LS04N,13,POINT,ball,Approach to end columns
+U35,SN74LS04N,14,+5V,power,Approach to end columns
+U36,SN74LS02N,1,BALL_LOAD_N,contact,Point awards
+U36,SN74LS02N,2,POINT,contact,Point awards
+U36,SN74LS02N,3,/Paddle contact/RUN_N,contact,Point awards
+U36,SN74LS02N,4,/Column selection/L_PADDLE_PIXEL,pixels,Point awards
+U36,SN74LS02N,5,/Column selection/L_SCAN_ABOVE,pixels,Point awards
+U36,SN74LS02N,6,/Column selection/L_SCAN_BELOW,pixels,Point awards
+U36,SN74LS02N,7,GND,power,Point awards
+U36,SN74LS02N,8,/Column selection/R_SCAN_ABOVE,pixels,Point awards
+U36,SN74LS02N,9,/Column selection/R_SCAN_BELOW,pixels,Point awards
+U36,SN74LS02N,10,/Column selection/R_PADDLE_PIXEL,pixels,Point awards
+U36,SN74LS02N,11,GND,power,Point awards
+U36,SN74LS02N,12,GND,power,Point awards
+U36,SN74LS02N,13,NC,power,Point awards
+U36,SN74LS02N,14,+5V,power,Point awards
+U37,SN74LS08N,1,BALL_STEP,ball,Ball update and X direction
+U37,SN74LS08N,2,/Ball motion/POINT_N,ball,Ball update and X direction
+U37,SN74LS08N,3,/Ball motion/BALL_TRAVEL,ball,Ball update and X direction
+U37,SN74LS08N,4,/Ball motion/BALL_TRAVEL,ball,Ball update and X direction
+U37,SN74LS08N,5,AT_SIDE,ball,Ball update and X direction
+U37,SN74LS08N,6,/Ball motion/DX_TOGGLE,ball,Ball update and X direction
+U37,SN74LS08N,7,GND,power,Ball update and X direction
+U37,SN74LS08N,8,/Ball motion/Y_DOWN_WANTED,ball,Ball update and X direction
+U37,SN74LS08N,9,/Ball motion/DOWN_OR_BOTTOM_HIT,ball,Ball update and X direction
+U37,SN74LS08N,10,/Ball motion/AIM_TOP_N,ball,Ball update and X direction
+U37,SN74LS08N,11,/Ball motion/Y_DOWN,ball,Ball update and X direction
+U37,SN74LS08N,12,/Ball motion/DOWN_OR_TOP_WALL,ball,Ball update and X direction
+U37,SN74LS08N,13,/Ball motion/NOT_BOTTOM_WALL,ball,Ball update and X direction
+U37,SN74LS08N,14,+5V,power,Ball update and X direction
+U38,SN74LS00N,1,TOWARD_LEFT,ball,Y direction and aim
+U38,SN74LS00N,2,L_TOP_EQ,ball,Y direction and aim
+U38,SN74LS00N,3,/Ball motion/L_AIM_TOP_N,ball,Y direction and aim
+U38,SN74LS00N,4,TOWARD_RIGHT,ball,Y direction and aim
+U38,SN74LS00N,5,R_TOP_EQ,ball,Y direction and aim
+U38,SN74LS00N,6,/Ball motion/R_AIM_TOP_N,ball,Y direction and aim
+U38,SN74LS00N,7,GND,power,Y direction and aim
+U38,SN74LS00N,8,/Ball motion/AIM_TOP,ball,Y direction and aim
+U38,SN74LS00N,9,/Ball motion/L_AIM_TOP_N,ball,Y direction and aim
+U38,SN74LS00N,10,/Ball motion/R_AIM_TOP_N,ball,Y direction and aim
+U38,SN74LS00N,11,/Ball motion/L_AIM_BOTTOM_N,ball,Y direction and aim
+U38,SN74LS00N,12,TOWARD_LEFT,ball,Y direction and aim
+U38,SN74LS00N,13,L_BOTTOM_EQ,ball,Y direction and aim
+U38,SN74LS00N,14,+5V,power,Y direction and aim
+U39,SN74LS00N,1,TOWARD_RIGHT,ball,Y direction and aim
+U39,SN74LS00N,2,R_BOTTOM_EQ,ball,Y direction and aim
+U39,SN74LS00N,3,/Ball motion/R_AIM_BOTTOM_N,ball,Y direction and aim
+U39,SN74LS00N,4,/Ball motion/L_AIM_BOTTOM_N,ball,Y direction and aim
+U39,SN74LS00N,5,/Ball motion/R_AIM_BOTTOM_N,ball,Y direction and aim
+U39,SN74LS00N,6,/Ball motion/AIM_BOTTOM,ball,Y direction and aim
+U39,SN74LS00N,7,GND,power,Y direction and aim
+U39,SN74LS00N,8,/Ball motion/DY_MOVE_N,ball,Y direction and aim
+U39,SN74LS00N,9,/Ball motion/BALL_TRAVEL,ball,Y direction and aim
+U39,SN74LS00N,10,/Ball motion/Y_DOWN,ball,Y direction and aim
+U39,SN74LS00N,11,/Ball motion/DY_HOLD_N,ball,Y direction and aim
+U39,SN74LS00N,12,/Ball motion/BALL_TRAVEL_N,ball,Y direction and aim
+U39,SN74LS00N,13,/Ball motion/DY,ball,Y direction and aim
+U39,SN74LS00N,14,+5V,power,Y direction and aim
+U40,SN74LS04N,1,/Ball motion/AIM_TOP,ball,Y direction and aim
+U40,SN74LS04N,2,/Ball motion/AIM_TOP_N,ball,Y direction and aim
+U40,SN74LS04N,3,BY0,ball,Y direction and aim
+U40,SN74LS04N,4,/Ball motion/BY0_N,ball,Y direction and aim
+U40,SN74LS04N,5,BY1,ball,Y direction and aim
+U40,SN74LS04N,6,/Ball motion/BY1_N,ball,Y direction and aim
+U40,SN74LS04N,7,GND,power,Y direction and aim
+U40,SN74LS04N,8,/Ball motion/BY2_N,ball,Y direction and aim
+U40,SN74LS04N,9,BY2,ball,Y direction and aim
+U40,SN74LS04N,10,/Ball motion/BY3_N,ball,Y direction and aim
+U40,SN74LS04N,11,BY3,ball,Y direction and aim
+U40,SN74LS04N,12,/Ball motion/TOP_WALL,ball,Y direction and aim
+U40,SN74LS04N,13,/Ball motion/NOT_TOP_WALL,ball,Y direction and aim
+U40,SN74LS04N,14,+5V,power,Y direction and aim
+U41,SN74LS20N,1,BY0,ball,Y direction and aim
+U41,SN74LS20N,2,BY1,ball,Y direction and aim
+U41,SN74LS20N,3,NC,power,Y direction and aim
+U41,SN74LS20N,4,BY2,ball,Y direction and aim
+U41,SN74LS20N,5,BY3,ball,Y direction and aim
+U41,SN74LS20N,6,/Ball motion/NOT_BOTTOM_WALL,ball,Y direction and aim
+U41,SN74LS20N,7,GND,power,Y direction and aim
+U41,SN74LS20N,8,/Ball motion/NOT_TOP_WALL,ball,Y direction and aim
+U41,SN74LS20N,9,/Ball motion/BY0_N,ball,Y direction and aim
+U41,SN74LS20N,10,/Ball motion/BY1_N,ball,Y direction and aim
+U41,SN74LS20N,11,NC,power,Y direction and aim
+U41,SN74LS20N,12,/Ball motion/BY2_N,ball,Y direction and aim
+U41,SN74LS20N,13,/Ball motion/BY3_N,ball,Y direction and aim
+U41,SN74LS20N,14,+5V,power,Y direction and aim
+U42,SN74LS32N,1,/Ball motion/Y_DOWN_WANTED,ball,Y direction and aim
+U42,SN74LS32N,2,/Ball motion/TOP_WALL,ball,Y direction and aim
+U42,SN74LS32N,3,/Ball motion/DOWN_OR_TOP_WALL,ball,Y direction and aim
+U42,SN74LS32N,4,BX2,pixels,Y direction and aim
+U42,SN74LS32N,5,/Column selection/COL_KILL0,pixels,Y direction and aim
+U42,SN74LS32N,6,/Column selection/COL_C0,pixels,Y direction and aim
+U42,SN74LS32N,7,GND,power,Y direction and aim
+U42,SN74LS32N,8,/Column selection/COL_C1,pixels,Y direction and aim
+U42,SN74LS32N,9,BX2,pixels,Y direction and aim
+U42,SN74LS32N,10,/Column selection/COL_KILL1,pixels,Y direction and aim
+U42,SN74LS32N,11,/Column selection/COL_C2,pixels,Y direction and aim
+U42,SN74LS32N,12,BX2,pixels,Y direction and aim
+U42,SN74LS32N,13,/Column selection/COL_KILL2,pixels,Y direction and aim
+U42,SN74LS32N,14,+5V,power,Y direction and aim
+U43,SN74LS04N,1,/Ball motion/BALL_TRAVEL,ball,Y direction and aim
+U43,SN74LS04N,2,/Ball motion/BALL_TRAVEL_N,ball,Y direction and aim
+U43,SN74LS04N,3,ROW_ADDR3,rows,Y direction and aim
+U43,SN74LS04N,4,/Row selection/ROW_ADDR3_N,rows,Y direction and aim
+U43,SN74LS04N,5,GND,power,Y direction and aim
+U43,SN74LS04N,6,NC,power,Y direction and aim
+U43,SN74LS04N,7,GND,power,Y direction and aim
+U43,SN74LS04N,8,NC,power,Y direction and aim
+U43,SN74LS04N,9,GND,power,Y direction and aim
+U43,SN74LS04N,10,NC,power,Y direction and aim
+U43,SN74LS04N,11,GND,power,Y direction and aim
+U43,SN74LS04N,12,NC,power,Y direction and aim
+U43,SN74LS04N,13,GND,power,Y direction and aim
+U43,SN74LS04N,14,+5V,power,Y direction and aim
+U44,SN74LS00N,1,/Ball motion/DY_MOVE_N,ball,Y direction and aim
+U44,SN74LS00N,2,/Ball motion/DY_HOLD_N,ball,Y direction and aim
+U44,SN74LS00N,3,/Ball motion/DY_NEXT,ball,Y direction and aim
+U44,SN74LS00N,4,/Scoreboard/LS0,score,Y direction and aim
+U44,SN74LS00N,5,/Scoreboard/LS3,score,Y direction and aim
+U44,SN74LS00N,6,/Scoreboard/LEFT_9_N,score,Y direction and aim
+U44,SN74LS00N,7,GND,power,Y direction and aim
+U44,SN74LS00N,8,/Scoreboard/RIGHT_9_N,score,Y direction and aim
+U44,SN74LS00N,9,/Scoreboard/RS0,score,Y direction and aim
+U44,SN74LS00N,10,/Scoreboard/RS3,score,Y direction and aim
+U44,SN74LS00N,11,NC,power,Y direction and aim
+U44,SN74LS00N,12,GND,power,Y direction and aim
+U44,SN74LS00N,13,GND,power,Y direction and aim
+U44,SN74LS00N,14,+5V,power,Y direction and aim
+U45,SN74LS74AN,1,+5V,ball,Y direction and aim
+U45,SN74LS74AN,2,/Ball motion/DY_NEXT,ball,Y direction and aim
+U45,SN74LS74AN,3,GAME_CLK,ball,Y direction and aim
+U45,SN74LS74AN,4,RUN,ball,Y direction and aim
+U45,SN74LS74AN,5,/Ball motion/DY,ball,Y direction and aim
+U45,SN74LS74AN,6,NC,ball,Y direction and aim
+U45,SN74LS74AN,7,GND,power,Y direction and aim
+U45,SN74LS74AN,8,NC,power,Y direction and aim
+U45,SN74LS74AN,9,NC,power,Y direction and aim
+U45,SN74LS74AN,10,+5V,power,Y direction and aim
+U45,SN74LS74AN,11,GND,power,Y direction and aim
+U45,SN74LS74AN,12,GND,power,Y direction and aim
+U45,SN74LS74AN,13,+5V,power,Y direction and aim
+U45,SN74LS74AN,14,+5V,power,Y direction and aim
+U46,SN74LS169BN,1,/Ball motion/X_UP,ball,"Ball X, low nibble"
+U46,SN74LS169BN,2,GAME_CLK,ball,"Ball X, low nibble"
+U46,SN74LS169BN,3,+5V,ball,"Ball X, low nibble"
+U46,SN74LS169BN,4,+5V,ball,"Ball X, low nibble"
+U46,SN74LS169BN,5,GND,ball,"Ball X, low nibble"
+U46,SN74LS169BN,6,+5V,ball,"Ball X, low nibble"
+U46,SN74LS169BN,7,/Ball motion/BALL_ENABLE_N,ball,"Ball X, low nibble"
+U46,SN74LS169BN,8,GND,ball,"Ball X, low nibble"
+U46,SN74LS169BN,9,BALL_LOAD_N,ball,"Ball X, low nibble"
+U46,SN74LS169BN,10,/Ball motion/BALL_ENABLE_N,ball,"Ball X, low nibble"
+U46,SN74LS169BN,11,BX3,ball,"Ball X, low nibble"
+U46,SN74LS169BN,12,BX2,ball,"Ball X, low nibble"
+U46,SN74LS169BN,13,BX1,ball,"Ball X, low nibble"
+U46,SN74LS169BN,14,BX0,ball,"Ball X, low nibble"
+U46,SN74LS169BN,15,/Ball motion/X_CARRY_N,ball,"Ball X, low nibble"
+U46,SN74LS169BN,16,+5V,ball,"Ball X, low nibble"
+U47,SN74LS169BN,1,/Ball motion/X_UP,ball,"Ball X, high nibble"
+U47,SN74LS169BN,2,GAME_CLK,ball,"Ball X, high nibble"
+U47,SN74LS169BN,3,GND,ball,"Ball X, high nibble"
+U47,SN74LS169BN,4,GND,ball,"Ball X, high nibble"
+U47,SN74LS169BN,5,GND,ball,"Ball X, high nibble"
+U47,SN74LS169BN,6,GND,ball,"Ball X, high nibble"
+U47,SN74LS169BN,7,/Ball motion/BALL_ENABLE_N,ball,"Ball X, high nibble"
+U47,SN74LS169BN,8,GND,ball,"Ball X, high nibble"
+U47,SN74LS169BN,9,BALL_LOAD_N,ball,"Ball X, high nibble"
+U47,SN74LS169BN,10,/Ball motion/X_CARRY_N,ball,"Ball X, high nibble"
+U47,SN74LS169BN,11,NC,ball,"Ball X, high nibble"
+U47,SN74LS169BN,12,NC,ball,"Ball X, high nibble"
+U47,SN74LS169BN,13,NC,ball,"Ball X, high nibble"
+U47,SN74LS169BN,14,BX4,ball,"Ball X, high nibble"
+U47,SN74LS169BN,15,NC,ball,"Ball X, high nibble"
+U47,SN74LS169BN,16,+5V,ball,"Ball X, high nibble"
+U48,SN74LS169BN,1,/Ball motion/Y_DOWN,ball,Ball Y
+U48,SN74LS169BN,2,GAME_CLK,ball,Ball Y
+U48,SN74LS169BN,3,+5V,ball,Ball Y
+U48,SN74LS169BN,4,+5V,ball,Ball Y
+U48,SN74LS169BN,5,+5V,ball,Ball Y
+U48,SN74LS169BN,6,GND,ball,Ball Y
+U48,SN74LS169BN,7,GND,ball,Ball Y
+U48,SN74LS169BN,8,GND,ball,Ball Y
+U48,SN74LS169BN,9,BALL_LOAD_N,ball,Ball Y
+U48,SN74LS169BN,10,/Ball motion/BALL_ENABLE_N,ball,Ball Y
+U48,SN74LS169BN,11,BY3,ball,Ball Y
+U48,SN74LS169BN,12,BY2,ball,Ball Y
+U48,SN74LS169BN,13,BY1,ball,Ball Y
+U48,SN74LS169BN,14,BY0,ball,Ball Y
+U48,SN74LS169BN,15,NC,ball,Ball Y
+U48,SN74LS169BN,16,+5V,ball,Ball Y
+U49,SN74LS161AN,1,RUN,score,L score count
+U49,SN74LS161AN,2,GAME_CLK,score,L score count
+U49,SN74LS161AN,3,GND,score,L score count
+U49,SN74LS161AN,4,GND,score,L score count
+U49,SN74LS161AN,5,GND,score,L score count
+U49,SN74LS161AN,6,GND,score,L score count
+U49,SN74LS161AN,7,POINT_L,score,L score count
+U49,SN74LS161AN,8,GND,score,L score count
+U49,SN74LS161AN,9,+5V,score,L score count
+U49,SN74LS161AN,10,+5V,score,L score count
+U49,SN74LS161AN,11,/Scoreboard/LS3,score,L score count
+U49,SN74LS161AN,12,/Scoreboard/LS2,score,L score count
+U49,SN74LS161AN,13,/Scoreboard/LS1,score,L score count
+U49,SN74LS161AN,14,/Scoreboard/LS0,score,L score count
+U49,SN74LS161AN,15,NC,score,L score count
+U49,SN74LS161AN,16,+5V,score,L score count
+U50,SN74LS47N,1,/Scoreboard/LS1,score,Left score
+U50,SN74LS47N,2,/Scoreboard/LS2,score,Left score
+U50,SN74LS47N,3,+5V,score,Left score
+U50,SN74LS47N,4,/Scoreboard/L_BI_N,score,Left score
+U50,SN74LS47N,5,+5V,score,Left score
+U50,SN74LS47N,6,/Scoreboard/LS3,score,Left score
+U50,SN74LS47N,7,/Scoreboard/LS0,score,Left score
+U50,SN74LS47N,8,GND,score,Left score
+U50,SN74LS47N,9,/Scoreboard/L_SEG_e,score,Left score
+U50,SN74LS47N,10,/Scoreboard/L_SEG_d,score,Left score
+U50,SN74LS47N,11,/Scoreboard/L_SEG_c,score,Left score
+U50,SN74LS47N,12,/Scoreboard/L_SEG_b,score,Left score
+U50,SN74LS47N,13,/Scoreboard/L_SEG_a,score,Left score
+U50,SN74LS47N,14,/Scoreboard/L_SEG_g,score,Left score
+U50,SN74LS47N,15,/Scoreboard/L_SEG_f,score,Left score
+U50,SN74LS47N,16,+5V,score,Left score
+R17,4.7k,1,+5V,score,BI/RBO pull-up
+R17,4.7k,2,/Scoreboard/L_BI_N,score,BI/RBO pull-up
+R18,470,1,/Scoreboard/L_SEG_a,score,a
+R18,470,2,/Scoreboard/L_LED_a,score,a
+R19,470,1,/Scoreboard/L_SEG_b,score,b
+R19,470,2,/Scoreboard/L_LED_b,score,b
+R20,470,1,/Scoreboard/L_SEG_c,score,c
+R20,470,2,/Scoreboard/L_LED_c,score,c
+R21,470,1,/Scoreboard/L_SEG_d,score,d
+R21,470,2,/Scoreboard/L_LED_d,score,d
+R22,470,1,/Scoreboard/L_SEG_e,score,e
+R22,470,2,/Scoreboard/L_LED_e,score,e
+R23,470,1,/Scoreboard/L_SEG_f,score,f
+R23,470,2,/Scoreboard/L_LED_f,score,f
+R24,470,1,/Scoreboard/L_SEG_g,score,g
+R24,470,2,/Scoreboard/L_LED_g,score,g
+DS1,SA56-11SURKWA,1,/Scoreboard/L_LED_e,score,L score
+DS1,SA56-11SURKWA,2,/Scoreboard/L_LED_d,score,L score
+DS1,SA56-11SURKWA,3,+5V,score,L score
+DS1,SA56-11SURKWA,4,/Scoreboard/L_LED_c,score,L score
+DS1,SA56-11SURKWA,5,NC,score,L score
+DS1,SA56-11SURKWA,6,/Scoreboard/L_LED_b,score,L score
+DS1,SA56-11SURKWA,7,/Scoreboard/L_LED_a,score,L score
+DS1,SA56-11SURKWA,8,+5V,score,L score
+DS1,SA56-11SURKWA,9,/Scoreboard/L_LED_f,score,L score
+DS1,SA56-11SURKWA,10,/Scoreboard/L_LED_g,score,L score
+U51,SN74LS161AN,1,RUN,score,R score count
+U51,SN74LS161AN,2,GAME_CLK,score,R score count
+U51,SN74LS161AN,3,GND,score,R score count
+U51,SN74LS161AN,4,GND,score,R score count
+U51,SN74LS161AN,5,GND,score,R score count
+U51,SN74LS161AN,6,GND,score,R score count
+U51,SN74LS161AN,7,POINT_R,score,R score count
+U51,SN74LS161AN,8,GND,score,R score count
+U51,SN74LS161AN,9,+5V,score,R score count
+U51,SN74LS161AN,10,+5V,score,R score count
+U51,SN74LS161AN,11,/Scoreboard/RS3,score,R score count
+U51,SN74LS161AN,12,/Scoreboard/RS2,score,R score count
+U51,SN74LS161AN,13,/Scoreboard/RS1,score,R score count
+U51,SN74LS161AN,14,/Scoreboard/RS0,score,R score count
+U51,SN74LS161AN,15,NC,score,R score count
+U51,SN74LS161AN,16,+5V,score,R score count
+U52,SN74LS47N,1,/Scoreboard/RS1,score,Right score
+U52,SN74LS47N,2,/Scoreboard/RS2,score,Right score
+U52,SN74LS47N,3,+5V,score,Right score
+U52,SN74LS47N,4,/Scoreboard/R_BI_N,score,Right score
+U52,SN74LS47N,5,+5V,score,Right score
+U52,SN74LS47N,6,/Scoreboard/RS3,score,Right score
+U52,SN74LS47N,7,/Scoreboard/RS0,score,Right score
+U52,SN74LS47N,8,GND,score,Right score
+U52,SN74LS47N,9,/Scoreboard/R_SEG_e,score,Right score
+U52,SN74LS47N,10,/Scoreboard/R_SEG_d,score,Right score
+U52,SN74LS47N,11,/Scoreboard/R_SEG_c,score,Right score
+U52,SN74LS47N,12,/Scoreboard/R_SEG_b,score,Right score
+U52,SN74LS47N,13,/Scoreboard/R_SEG_a,score,Right score
+U52,SN74LS47N,14,/Scoreboard/R_SEG_g,score,Right score
+U52,SN74LS47N,15,/Scoreboard/R_SEG_f,score,Right score
+U52,SN74LS47N,16,+5V,score,Right score
+R25,4.7k,1,+5V,score,BI/RBO pull-up
+R25,4.7k,2,/Scoreboard/R_BI_N,score,BI/RBO pull-up
+R26,470,1,/Scoreboard/R_SEG_a,score,a
+R26,470,2,/Scoreboard/R_LED_a,score,a
+R27,470,1,/Scoreboard/R_SEG_b,score,b
+R27,470,2,/Scoreboard/R_LED_b,score,b
+R28,470,1,/Scoreboard/R_SEG_c,score,c
+R28,470,2,/Scoreboard/R_LED_c,score,c
+R29,470,1,/Scoreboard/R_SEG_d,score,d
+R29,470,2,/Scoreboard/R_LED_d,score,d
+R30,470,1,/Scoreboard/R_SEG_e,score,e
+R30,470,2,/Scoreboard/R_LED_e,score,e
+R31,470,1,/Scoreboard/R_SEG_f,score,f
+R31,470,2,/Scoreboard/R_LED_f,score,f
+R32,470,1,/Scoreboard/R_SEG_g,score,g
+R32,470,2,/Scoreboard/R_LED_g,score,g
+DS2,SA56-11SURKWA,1,/Scoreboard/R_LED_e,score,R score
+DS2,SA56-11SURKWA,2,/Scoreboard/R_LED_d,score,R score
+DS2,SA56-11SURKWA,3,+5V,score,R score
+DS2,SA56-11SURKWA,4,/Scoreboard/R_LED_c,score,R score
+DS2,SA56-11SURKWA,5,NC,score,R score
+DS2,SA56-11SURKWA,6,/Scoreboard/R_LED_b,score,R score
+DS2,SA56-11SURKWA,7,/Scoreboard/R_LED_a,score,R score
+DS2,SA56-11SURKWA,8,+5V,score,R score
+DS2,SA56-11SURKWA,9,/Scoreboard/R_LED_f,score,R score
+DS2,SA56-11SURKWA,10,/Scoreboard/R_LED_g,score,R score
+U53,SN74LS08N,1,/Scoreboard/LEFT_9_N,score,Match over
+U53,SN74LS08N,2,/Scoreboard/RIGHT_9_N,score,Match over
+U53,SN74LS08N,3,/Scoreboard/NO_WINNER,score,Match over
+U53,SN74LS08N,4,RUN,score,Match over
+U53,SN74LS08N,5,/Scoreboard/NO_WINNER,score,Match over
+U53,SN74LS08N,6,PLAY,score,Match over
+U53,SN74LS08N,7,GND,power,Match over
+U53,SN74LS08N,8,NC,power,Match over
+U53,SN74LS08N,9,GND,power,Match over
+U53,SN74LS08N,10,GND,power,Match over
+U53,SN74LS08N,11,NC,power,Match over
+U53,SN74LS08N,12,GND,power,Match over
+U53,SN74LS08N,13,GND,power,Match over
+U53,SN74LS08N,14,+5V,power,Match over
+TP5,PLAY,1,PLAY,score,Match over
+U54,SN74LS85N,1,BY3,pixels,Scanned row equals ball Y
+U54,SN74LS85N,2,GND,pixels,Scanned row equals ball Y
+U54,SN74LS85N,3,+5V,pixels,Scanned row equals ball Y
+U54,SN74LS85N,4,GND,pixels,Scanned row equals ball Y
+U54,SN74LS85N,5,NC,pixels,Scanned row equals ball Y
+U54,SN74LS85N,6,/Column selection/BALL_ROW,pixels,Scanned row equals ball Y
+U54,SN74LS85N,7,NC,pixels,Scanned row equals ball Y
+U54,SN74LS85N,8,GND,pixels,Scanned row equals ball Y
+U54,SN74LS85N,9,BY0,pixels,Scanned row equals ball Y
+U54,SN74LS85N,10,ROW_ADDR0,pixels,Scanned row equals ball Y
+U54,SN74LS85N,11,BY1,pixels,Scanned row equals ball Y
+U54,SN74LS85N,12,ROW_ADDR1,pixels,Scanned row equals ball Y
+U54,SN74LS85N,13,ROW_ADDR2,pixels,Scanned row equals ball Y
+U54,SN74LS85N,14,BY2,pixels,Scanned row equals ball Y
+U54,SN74LS85N,15,ROW_ADDR3,pixels,Scanned row equals ball Y
+U54,SN74LS85N,16,+5V,pixels,Scanned row equals ball Y
+U55,SN74LS85N,1,LP3,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,2,GND,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,3,+5V,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,4,GND,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,5,NC,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,6,NC,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,7,/Column selection/L_SCAN_ABOVE,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,8,GND,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,9,LP0,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,10,ROW_ADDR0,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,11,LP1,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,12,ROW_ADDR1,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,13,ROW_ADDR2,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,14,LP2,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,15,ROW_ADDR3,pixels,Scanned row vs. paddle top
+U55,SN74LS85N,16,+5V,pixels,Scanned row vs. paddle top
+U56,SN74LS85N,1,L_END3,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,2,GND,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,3,+5V,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,4,GND,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,5,/Column selection/L_SCAN_BELOW,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,6,NC,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,7,NC,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,8,GND,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,9,L_END0,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,10,ROW_ADDR0,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,11,L_END1,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,12,ROW_ADDR1,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,13,ROW_ADDR2,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,14,L_END2,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,15,ROW_ADDR3,pixels,Scanned row vs. paddle bottom
+U56,SN74LS85N,16,+5V,pixels,Scanned row vs. paddle bottom
+U57,SN74LS85N,1,RP3,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,2,GND,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,3,+5V,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,4,GND,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,5,NC,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,6,NC,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,7,/Column selection/R_SCAN_ABOVE,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,8,GND,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,9,RP0,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,10,ROW_ADDR0,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,11,RP1,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,12,ROW_ADDR1,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,13,ROW_ADDR2,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,14,RP2,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,15,ROW_ADDR3,pixels,Scanned row vs. paddle top
+U57,SN74LS85N,16,+5V,pixels,Scanned row vs. paddle top
+U58,SN74LS85N,1,R_END3,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,2,GND,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,3,+5V,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,4,GND,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,5,/Column selection/R_SCAN_BELOW,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,6,NC,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,7,NC,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,8,GND,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,9,R_END0,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,10,ROW_ADDR0,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,11,R_END1,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,12,ROW_ADDR1,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,13,ROW_ADDR2,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,14,R_END2,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,15,ROW_ADDR3,pixels,Scanned row vs. paddle bottom
+U58,SN74LS85N,16,+5V,pixels,Scanned row vs. paddle bottom
+U59,SN74LS10N,1,/Column selection/BALL_ROW,pixels,Ball columns 0-7
+U59,SN74LS10N,2,BX3_N,pixels,Ball columns 0-7
+U59,SN74LS10N,3,/Column selection/BALL_ROW,pixels,Ball columns 0-7
+U59,SN74LS10N,4,BX3,pixels,Ball columns 0-7
+U59,SN74LS10N,5,BX4_N,pixels,Ball columns 0-7
+U59,SN74LS10N,6,/Column selection/COL_KILL1,pixels,Ball columns 0-7
+U59,SN74LS10N,7,GND,power,Ball columns 0-7
+U59,SN74LS10N,8,/Column selection/COL_KILL2,pixels,Ball columns 0-7
+U59,SN74LS10N,9,/Column selection/BALL_ROW,pixels,Ball columns 0-7
+U59,SN74LS10N,10,BX3_N,pixels,Ball columns 0-7
+U59,SN74LS10N,11,BX4,pixels,Ball columns 0-7
+U59,SN74LS10N,12,/Column selection/COL_KILL0,pixels,Ball columns 0-7
+U59,SN74LS10N,13,BX4_N,pixels,Ball columns 0-7
+U59,SN74LS10N,14,+5V,power,Ball columns 0-7
+U60,SN74LS145N,1,NC,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,2,COL_SINK1,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,3,COL_SINK2,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,4,COL_SINK3,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,5,COL_SINK4,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,6,COL_SINK5,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,7,COL_SINK6,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,8,GND,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,9,COL_SINK7,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,10,NC,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,11,NC,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,12,/Column selection/COL_KILL0,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,13,/Column selection/COL_C0,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,14,BX1,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,15,BX0,pixels,"Open-collector columns, bank 0"
+U60,SN74LS145N,16,+5V,pixels,"Open-collector columns, bank 0"
+U61,SN74LS145N,1,COL_SINK8,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,2,COL_SINK9,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,3,COL_SINK10,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,4,COL_SINK11,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,5,COL_SINK12,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,6,COL_SINK13,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,7,COL_SINK14,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,8,GND,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,9,COL_SINK15,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,10,NC,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,11,NC,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,12,/Column selection/COL_KILL1,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,13,/Column selection/COL_C1,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,14,BX1,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,15,BX0,pixels,"Open-collector columns, bank 1"
+U61,SN74LS145N,16,+5V,pixels,"Open-collector columns, bank 1"
+U62,SN74LS145N,1,COL_SINK16,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,2,COL_SINK17,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,3,COL_SINK18,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,4,COL_SINK19,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,5,COL_SINK20,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,6,COL_SINK21,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,7,COL_SINK22,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,8,GND,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,9,NC,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,10,NC,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,11,NC,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,12,/Column selection/COL_KILL2,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,13,/Column selection/COL_C2,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,14,BX1,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,15,BX0,pixels,"Open-collector columns, bank 2"
+U62,SN74LS145N,16,+5V,pixels,"Open-collector columns, bank 2"
+U63,SN74LS10N,1,SHOW,rows,Row decoder 0
+U63,SN74LS10N,2,RUN,rows,Row decoder 0
+U63,SN74LS10N,3,SHOW,rows,Row decoder 0
+U63,SN74LS10N,4,RUN,rows,Row decoder 0
+U63,SN74LS10N,5,ROW_ADDR3,rows,Row decoder 0
+U63,SN74LS10N,6,/Row selection/ROW_KILL1,rows,Row decoder 0
+U63,SN74LS10N,7,GND,power,Row decoder 0
+U63,SN74LS10N,8,NC,power,Row decoder 0
+U63,SN74LS10N,9,GND,power,Row decoder 0
+U63,SN74LS10N,10,GND,power,Row decoder 0
+U63,SN74LS10N,11,GND,power,Row decoder 0
+U63,SN74LS10N,12,/Row selection/ROW_KILL0,rows,Row decoder 0
+U63,SN74LS10N,13,/Row selection/ROW_ADDR3_N,rows,Row decoder 0
+U63,SN74LS10N,14,+5V,power,Row decoder 0
+U64,SN74LS32N,1,ROW_ADDR2,rows,Row decoder 0
+U64,SN74LS32N,2,/Row selection/ROW_KILL0,rows,Row decoder 0
+U64,SN74LS32N,3,/Row selection/ROW_C0,rows,Row decoder 0
+U64,SN74LS32N,4,ROW_ADDR2,rows,Row decoder 0
+U64,SN74LS32N,5,/Row selection/ROW_KILL1,rows,Row decoder 0
+U64,SN74LS32N,6,/Row selection/ROW_C1,rows,Row decoder 0
+U64,SN74LS32N,7,GND,power,Row decoder 0
+U64,SN74LS32N,8,NC,power,Row decoder 0
+U64,SN74LS32N,9,GND,power,Row decoder 0
+U64,SN74LS32N,10,GND,power,Row decoder 0
+U64,SN74LS32N,11,NC,power,Row decoder 0
+U64,SN74LS32N,12,GND,power,Row decoder 0
+U64,SN74LS32N,13,GND,power,Row decoder 0
+U64,SN74LS32N,14,+5V,power,Row decoder 0
+U65,SN74LS145N,1,/Row selection/ROW_SELECT_N0,rows,Row decoder 0
+U65,SN74LS145N,2,/Row selection/ROW_SELECT_N1,rows,Row decoder 0
+U65,SN74LS145N,3,/Row selection/ROW_SELECT_N2,rows,Row decoder 0
+U65,SN74LS145N,4,/Row selection/ROW_SELECT_N3,rows,Row decoder 0
+U65,SN74LS145N,5,/Row selection/ROW_SELECT_N4,rows,Row decoder 0
+U65,SN74LS145N,6,/Row selection/ROW_SELECT_N5,rows,Row decoder 0
+U65,SN74LS145N,7,/Row selection/ROW_SELECT_N6,rows,Row decoder 0
+U65,SN74LS145N,8,GND,rows,Row decoder 0
+U65,SN74LS145N,9,/Row selection/ROW_SELECT_N7,rows,Row decoder 0
+U65,SN74LS145N,10,NC,rows,Row decoder 0
+U65,SN74LS145N,11,NC,rows,Row decoder 0
+U65,SN74LS145N,12,/Row selection/ROW_KILL0,rows,Row decoder 0
+U65,SN74LS145N,13,/Row selection/ROW_C0,rows,Row decoder 0
+U65,SN74LS145N,14,ROW_ADDR1,rows,Row decoder 0
+U65,SN74LS145N,15,ROW_ADDR0,rows,Row decoder 0
+U65,SN74LS145N,16,+5V,rows,Row decoder 0
+U66,SN74LS145N,1,/Row selection/ROW_SELECT_N8,rows,Row decoder 1
+U66,SN74LS145N,2,/Row selection/ROW_SELECT_N9,rows,Row decoder 1
+U66,SN74LS145N,3,/Row selection/ROW_SELECT_N10,rows,Row decoder 1
+U66,SN74LS145N,4,/Row selection/ROW_SELECT_N11,rows,Row decoder 1
+U66,SN74LS145N,5,/Row selection/ROW_SELECT_N12,rows,Row decoder 1
+U66,SN74LS145N,6,/Row selection/ROW_SELECT_N13,rows,Row decoder 1
+U66,SN74LS145N,7,/Row selection/ROW_SELECT_N14,rows,Row decoder 1
+U66,SN74LS145N,8,GND,rows,Row decoder 1
+U66,SN74LS145N,9,/Row selection/ROW_SELECT_N15,rows,Row decoder 1
+U66,SN74LS145N,10,NC,rows,Row decoder 1
+U66,SN74LS145N,11,NC,rows,Row decoder 1
+U66,SN74LS145N,12,/Row selection/ROW_KILL1,rows,Row decoder 1
+U66,SN74LS145N,13,/Row selection/ROW_C1,rows,Row decoder 1
+U66,SN74LS145N,14,ROW_ADDR1,rows,Row decoder 1
+U66,SN74LS145N,15,ROW_ADDR0,rows,Row decoder 1
+U66,SN74LS145N,16,+5V,rows,Row decoder 1
+R33,680,1,/Row selection/ROW_SELECT_N0,rows,Row 0
+R33,680,2,Net-(Q2-B),rows,Row 0
+R34,1k,1,+5V,rows,Row 0
+R34,1k,2,Net-(Q2-B),rows,Row 0
+Q2,2N3906,1,+5V,rows,Row 0
+Q2,2N3906,2,Net-(Q2-B),rows,Row 0
+Q2,2N3906,3,ANODE0,rows,Row 0
+R35,4.7k,1,ANODE0,rows,Row 0
+R35,4.7k,2,GND,rows,Row 0
+R36,680,1,/Row selection/ROW_SELECT_N1,rows,Row 1
+R36,680,2,Net-(Q3-B),rows,Row 1
+R37,1k,1,+5V,rows,Row 1
+R37,1k,2,Net-(Q3-B),rows,Row 1
+Q3,2N3906,1,+5V,rows,Row 1
+Q3,2N3906,2,Net-(Q3-B),rows,Row 1
+Q3,2N3906,3,ANODE1,rows,Row 1
+R38,4.7k,1,ANODE1,rows,Row 1
+R38,4.7k,2,GND,rows,Row 1
+R39,680,1,/Row selection/ROW_SELECT_N2,rows,Row 2
+R39,680,2,Net-(Q4-B),rows,Row 2
+R40,1k,1,+5V,rows,Row 2
+R40,1k,2,Net-(Q4-B),rows,Row 2
+Q4,2N3906,1,+5V,rows,Row 2
+Q4,2N3906,2,Net-(Q4-B),rows,Row 2
+Q4,2N3906,3,ANODE2,rows,Row 2
+R41,4.7k,1,ANODE2,rows,Row 2
+R41,4.7k,2,GND,rows,Row 2
+R42,680,1,/Row selection/ROW_SELECT_N3,rows,Row 3
+R42,680,2,Net-(Q5-B),rows,Row 3
+R43,1k,1,+5V,rows,Row 3
+R43,1k,2,Net-(Q5-B),rows,Row 3
+Q5,2N3906,1,+5V,rows,Row 3
+Q5,2N3906,2,Net-(Q5-B),rows,Row 3
+Q5,2N3906,3,ANODE3,rows,Row 3
+R44,4.7k,1,ANODE3,rows,Row 3
+R44,4.7k,2,GND,rows,Row 3
+R45,680,1,/Row selection/ROW_SELECT_N4,rows,Row 4
+R45,680,2,Net-(Q6-B),rows,Row 4
+R46,1k,1,+5V,rows,Row 4
+R46,1k,2,Net-(Q6-B),rows,Row 4
+Q6,2N3906,1,+5V,rows,Row 4
+Q6,2N3906,2,Net-(Q6-B),rows,Row 4
+Q6,2N3906,3,ANODE4,rows,Row 4
+R47,4.7k,1,ANODE4,rows,Row 4
+R47,4.7k,2,GND,rows,Row 4
+R48,680,1,/Row selection/ROW_SELECT_N5,rows,Row 5
+R48,680,2,Net-(Q7-B),rows,Row 5
+R49,1k,1,+5V,rows,Row 5
+R49,1k,2,Net-(Q7-B),rows,Row 5
+Q7,2N3906,1,+5V,rows,Row 5
+Q7,2N3906,2,Net-(Q7-B),rows,Row 5
+Q7,2N3906,3,ANODE5,rows,Row 5
+R50,4.7k,1,ANODE5,rows,Row 5
+R50,4.7k,2,GND,rows,Row 5
+R51,680,1,/Row selection/ROW_SELECT_N6,rows,Row 6
+R51,680,2,Net-(Q8-B),rows,Row 6
+R52,1k,1,+5V,rows,Row 6
+R52,1k,2,Net-(Q8-B),rows,Row 6
+Q8,2N3906,1,+5V,rows,Row 6
+Q8,2N3906,2,Net-(Q8-B),rows,Row 6
+Q8,2N3906,3,ANODE6,rows,Row 6
+R53,4.7k,1,ANODE6,rows,Row 6
+R53,4.7k,2,GND,rows,Row 6
+R54,680,1,/Row selection/ROW_SELECT_N7,rows,Row 7
+R54,680,2,Net-(Q9-B),rows,Row 7
+R55,1k,1,+5V,rows,Row 7
+R55,1k,2,Net-(Q9-B),rows,Row 7
+Q9,2N3906,1,+5V,rows,Row 7
+Q9,2N3906,2,Net-(Q9-B),rows,Row 7
+Q9,2N3906,3,ANODE7,rows,Row 7
+R56,4.7k,1,ANODE7,rows,Row 7
+R56,4.7k,2,GND,rows,Row 7
+R57,680,1,/Row selection/ROW_SELECT_N8,rows,Row 8
+R57,680,2,Net-(Q10-B),rows,Row 8
+R58,1k,1,+5V,rows,Row 8
+R58,1k,2,Net-(Q10-B),rows,Row 8
+Q10,2N3906,1,+5V,rows,Row 8
+Q10,2N3906,2,Net-(Q10-B),rows,Row 8
+Q10,2N3906,3,ANODE8,rows,Row 8
+R59,4.7k,1,ANODE8,rows,Row 8
+R59,4.7k,2,GND,rows,Row 8
+R60,680,1,/Row selection/ROW_SELECT_N9,rows,Row 9
+R60,680,2,Net-(Q11-B),rows,Row 9
+R61,1k,1,+5V,rows,Row 9
+R61,1k,2,Net-(Q11-B),rows,Row 9
+Q11,2N3906,1,+5V,rows,Row 9
+Q11,2N3906,2,Net-(Q11-B),rows,Row 9
+Q11,2N3906,3,ANODE9,rows,Row 9
+R62,4.7k,1,ANODE9,rows,Row 9
+R62,4.7k,2,GND,rows,Row 9
+R63,680,1,/Row selection/ROW_SELECT_N10,rows,Row 10
+R63,680,2,Net-(Q12-B),rows,Row 10
+R64,1k,1,+5V,rows,Row 10
+R64,1k,2,Net-(Q12-B),rows,Row 10
+Q12,2N3906,1,+5V,rows,Row 10
+Q12,2N3906,2,Net-(Q12-B),rows,Row 10
+Q12,2N3906,3,ANODE10,rows,Row 10
+R65,4.7k,1,ANODE10,rows,Row 10
+R65,4.7k,2,GND,rows,Row 10
+R66,680,1,/Row selection/ROW_SELECT_N11,rows,Row 11
+R66,680,2,Net-(Q13-B),rows,Row 11
+R67,1k,1,+5V,rows,Row 11
+R67,1k,2,Net-(Q13-B),rows,Row 11
+Q13,2N3906,1,+5V,rows,Row 11
+Q13,2N3906,2,Net-(Q13-B),rows,Row 11
+Q13,2N3906,3,ANODE11,rows,Row 11
+R68,4.7k,1,ANODE11,rows,Row 11
+R68,4.7k,2,GND,rows,Row 11
+R69,680,1,/Row selection/ROW_SELECT_N12,rows,Row 12
+R69,680,2,Net-(Q14-B),rows,Row 12
+R70,1k,1,+5V,rows,Row 12
+R70,1k,2,Net-(Q14-B),rows,Row 12
+Q14,2N3906,1,+5V,rows,Row 12
+Q14,2N3906,2,Net-(Q14-B),rows,Row 12
+Q14,2N3906,3,ANODE12,rows,Row 12
+R71,4.7k,1,ANODE12,rows,Row 12
+R71,4.7k,2,GND,rows,Row 12
+R72,680,1,/Row selection/ROW_SELECT_N13,rows,Row 13
+R72,680,2,Net-(Q15-B),rows,Row 13
+R73,1k,1,+5V,rows,Row 13
+R73,1k,2,Net-(Q15-B),rows,Row 13
+Q15,2N3906,1,+5V,rows,Row 13
+Q15,2N3906,2,Net-(Q15-B),rows,Row 13
+Q15,2N3906,3,ANODE13,rows,Row 13
+R74,4.7k,1,ANODE13,rows,Row 13
+R74,4.7k,2,GND,rows,Row 13
+R75,680,1,/Row selection/ROW_SELECT_N14,rows,Row 14
+R75,680,2,Net-(Q16-B),rows,Row 14
+R76,1k,1,+5V,rows,Row 14
+R76,1k,2,Net-(Q16-B),rows,Row 14
+Q16,2N3906,1,+5V,rows,Row 14
+Q16,2N3906,2,Net-(Q16-B),rows,Row 14
+Q16,2N3906,3,ANODE14,rows,Row 14
+R77,4.7k,1,ANODE14,rows,Row 14
+R77,4.7k,2,GND,rows,Row 14
+R78,680,1,/Row selection/ROW_SELECT_N15,rows,Row 15
+R78,680,2,Net-(Q17-B),rows,Row 15
+R79,1k,1,+5V,rows,Row 15
+R79,1k,2,Net-(Q17-B),rows,Row 15
+Q17,2N3906,1,+5V,rows,Row 15
+Q17,2N3906,2,Net-(Q17-B),rows,Row 15
+Q17,2N3906,3,ANODE15,rows,Row 15
+R80,4.7k,1,ANODE15,rows,Row 15
+R80,4.7k,2,GND,rows,Row 15
+C8,47 uF,1,+5V,rows,Row supply
+C8,47 uF,2,GND,rows,Row supply
+R81,240,1,COL_SINK0,matrix,Column 0
+R81,240,2,CATHODE0,matrix,Column 0
+R82,240,1,COL_SINK1,matrix,Column 1
+R82,240,2,CATHODE1,matrix,Column 1
+R83,240,1,COL_SINK2,matrix,Column 2
+R83,240,2,CATHODE2,matrix,Column 2
+R84,240,1,COL_SINK3,matrix,Column 3
+R84,240,2,CATHODE3,matrix,Column 3
+R85,240,1,COL_SINK4,matrix,Column 4
+R85,240,2,CATHODE4,matrix,Column 4
+R86,240,1,COL_SINK5,matrix,Column 5
+R86,240,2,CATHODE5,matrix,Column 5
+R87,240,1,COL_SINK6,matrix,Column 6
+R87,240,2,CATHODE6,matrix,Column 6
+R88,240,1,COL_SINK7,matrix,Column 7
+R88,240,2,CATHODE7,matrix,Column 7
+R89,240,1,COL_SINK8,matrix,Column 8
+R89,240,2,CATHODE8,matrix,Column 8
+R90,240,1,COL_SINK9,matrix,Column 9
+R90,240,2,CATHODE9,matrix,Column 9
+R91,240,1,COL_SINK10,matrix,Column 10
+R91,240,2,CATHODE10,matrix,Column 10
+R92,240,1,COL_SINK11,matrix,Column 11
+R92,240,2,CATHODE11,matrix,Column 11
+R93,240,1,COL_SINK12,matrix,Column 12
+R93,240,2,CATHODE12,matrix,Column 12
+R94,240,1,COL_SINK13,matrix,Column 13
+R94,240,2,CATHODE13,matrix,Column 13
+R95,240,1,COL_SINK14,matrix,Column 14
+R95,240,2,CATHODE14,matrix,Column 14
+R96,240,1,COL_SINK15,matrix,Column 15
+R96,240,2,CATHODE15,matrix,Column 15
+R97,240,1,COL_SINK16,matrix,Column 16
+R97,240,2,CATHODE16,matrix,Column 16
+R98,240,1,COL_SINK17,matrix,Column 17
+R98,240,2,CATHODE17,matrix,Column 17
+R99,240,1,COL_SINK18,matrix,Column 18
+R99,240,2,CATHODE18,matrix,Column 18
+R100,240,1,COL_SINK19,matrix,Column 19
+R100,240,2,CATHODE19,matrix,Column 19
+R101,240,1,COL_SINK20,matrix,Column 20
+R101,240,2,CATHODE20,matrix,Column 20
+R102,240,1,COL_SINK21,matrix,Column 21
+R102,240,2,CATHODE21,matrix,Column 21
+R103,240,1,COL_SINK22,matrix,Column 22
+R103,240,2,CATHODE22,matrix,Column 22
+R104,240,1,COL_SINK23,matrix,Column 23
+R104,240,2,CATHODE23,matrix,Column 23
+D2,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=0"
+D2,WP7113SURDK,2,ANODE0,tile00,"X=0, Y=0"
+D3,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=0"
+D3,WP7113SURDK,2,ANODE0,tile00,"X=1, Y=0"
+D4,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=0"
+D4,WP7113SURDK,2,ANODE0,tile00,"X=2, Y=0"
+D5,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=0"
+D5,WP7113SURDK,2,ANODE0,tile00,"X=3, Y=0"
+D6,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=0"
+D6,WP7113SURDK,2,ANODE0,tile00,"X=4, Y=0"
+D7,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=0"
+D7,WP7113SURDK,2,ANODE0,tile00,"X=5, Y=0"
+D8,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=0"
+D8,WP7113SURDK,2,ANODE0,tile00,"X=6, Y=0"
+D9,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=0"
+D9,WP7113SURDK,2,ANODE0,tile00,"X=7, Y=0"
+D10,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=0"
+D10,WP7113SURDK,2,ANODE0,tile01,"X=8, Y=0"
+D11,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=0"
+D11,WP7113SURDK,2,ANODE0,tile01,"X=9, Y=0"
+D12,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=0"
+D12,WP7113SURDK,2,ANODE0,tile01,"X=10, Y=0"
+D13,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=0"
+D13,WP7113SURDK,2,ANODE0,tile01,"X=11, Y=0"
+D14,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=0"
+D14,WP7113SURDK,2,ANODE0,tile01,"X=12, Y=0"
+D15,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=0"
+D15,WP7113SURDK,2,ANODE0,tile01,"X=13, Y=0"
+D16,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=0"
+D16,WP7113SURDK,2,ANODE0,tile01,"X=14, Y=0"
+D17,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=0"
+D17,WP7113SURDK,2,ANODE0,tile01,"X=15, Y=0"
+D18,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=0"
+D18,WP7113SURDK,2,ANODE0,tile02,"X=16, Y=0"
+D19,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=0"
+D19,WP7113SURDK,2,ANODE0,tile02,"X=17, Y=0"
+D20,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=0"
+D20,WP7113SURDK,2,ANODE0,tile02,"X=18, Y=0"
+D21,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=0"
+D21,WP7113SURDK,2,ANODE0,tile02,"X=19, Y=0"
+D22,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=0"
+D22,WP7113SURDK,2,ANODE0,tile02,"X=20, Y=0"
+D23,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=0"
+D23,WP7113SURDK,2,ANODE0,tile02,"X=21, Y=0"
+D24,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=0"
+D24,WP7113SURDK,2,ANODE0,tile02,"X=22, Y=0"
+D25,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=0"
+D25,WP7113SURDK,2,ANODE0,tile02,"X=23, Y=0"
+D26,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=1"
+D26,WP7113SURDK,2,ANODE1,tile00,"X=0, Y=1"
+D27,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=1"
+D27,WP7113SURDK,2,ANODE1,tile00,"X=1, Y=1"
+D28,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=1"
+D28,WP7113SURDK,2,ANODE1,tile00,"X=2, Y=1"
+D29,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=1"
+D29,WP7113SURDK,2,ANODE1,tile00,"X=3, Y=1"
+D30,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=1"
+D30,WP7113SURDK,2,ANODE1,tile00,"X=4, Y=1"
+D31,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=1"
+D31,WP7113SURDK,2,ANODE1,tile00,"X=5, Y=1"
+D32,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=1"
+D32,WP7113SURDK,2,ANODE1,tile00,"X=6, Y=1"
+D33,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=1"
+D33,WP7113SURDK,2,ANODE1,tile00,"X=7, Y=1"
+D34,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=1"
+D34,WP7113SURDK,2,ANODE1,tile01,"X=8, Y=1"
+D35,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=1"
+D35,WP7113SURDK,2,ANODE1,tile01,"X=9, Y=1"
+D36,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=1"
+D36,WP7113SURDK,2,ANODE1,tile01,"X=10, Y=1"
+D37,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=1"
+D37,WP7113SURDK,2,ANODE1,tile01,"X=11, Y=1"
+D38,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=1"
+D38,WP7113SURDK,2,ANODE1,tile01,"X=12, Y=1"
+D39,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=1"
+D39,WP7113SURDK,2,ANODE1,tile01,"X=13, Y=1"
+D40,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=1"
+D40,WP7113SURDK,2,ANODE1,tile01,"X=14, Y=1"
+D41,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=1"
+D41,WP7113SURDK,2,ANODE1,tile01,"X=15, Y=1"
+D42,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=1"
+D42,WP7113SURDK,2,ANODE1,tile02,"X=16, Y=1"
+D43,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=1"
+D43,WP7113SURDK,2,ANODE1,tile02,"X=17, Y=1"
+D44,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=1"
+D44,WP7113SURDK,2,ANODE1,tile02,"X=18, Y=1"
+D45,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=1"
+D45,WP7113SURDK,2,ANODE1,tile02,"X=19, Y=1"
+D46,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=1"
+D46,WP7113SURDK,2,ANODE1,tile02,"X=20, Y=1"
+D47,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=1"
+D47,WP7113SURDK,2,ANODE1,tile02,"X=21, Y=1"
+D48,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=1"
+D48,WP7113SURDK,2,ANODE1,tile02,"X=22, Y=1"
+D49,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=1"
+D49,WP7113SURDK,2,ANODE1,tile02,"X=23, Y=1"
+D50,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=2"
+D50,WP7113SURDK,2,ANODE2,tile00,"X=0, Y=2"
+D51,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=2"
+D51,WP7113SURDK,2,ANODE2,tile00,"X=1, Y=2"
+D52,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=2"
+D52,WP7113SURDK,2,ANODE2,tile00,"X=2, Y=2"
+D53,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=2"
+D53,WP7113SURDK,2,ANODE2,tile00,"X=3, Y=2"
+D54,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=2"
+D54,WP7113SURDK,2,ANODE2,tile00,"X=4, Y=2"
+D55,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=2"
+D55,WP7113SURDK,2,ANODE2,tile00,"X=5, Y=2"
+D56,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=2"
+D56,WP7113SURDK,2,ANODE2,tile00,"X=6, Y=2"
+D57,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=2"
+D57,WP7113SURDK,2,ANODE2,tile00,"X=7, Y=2"
+D58,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=2"
+D58,WP7113SURDK,2,ANODE2,tile01,"X=8, Y=2"
+D59,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=2"
+D59,WP7113SURDK,2,ANODE2,tile01,"X=9, Y=2"
+D60,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=2"
+D60,WP7113SURDK,2,ANODE2,tile01,"X=10, Y=2"
+D61,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=2"
+D61,WP7113SURDK,2,ANODE2,tile01,"X=11, Y=2"
+D62,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=2"
+D62,WP7113SURDK,2,ANODE2,tile01,"X=12, Y=2"
+D63,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=2"
+D63,WP7113SURDK,2,ANODE2,tile01,"X=13, Y=2"
+D64,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=2"
+D64,WP7113SURDK,2,ANODE2,tile01,"X=14, Y=2"
+D65,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=2"
+D65,WP7113SURDK,2,ANODE2,tile01,"X=15, Y=2"
+D66,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=2"
+D66,WP7113SURDK,2,ANODE2,tile02,"X=16, Y=2"
+D67,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=2"
+D67,WP7113SURDK,2,ANODE2,tile02,"X=17, Y=2"
+D68,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=2"
+D68,WP7113SURDK,2,ANODE2,tile02,"X=18, Y=2"
+D69,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=2"
+D69,WP7113SURDK,2,ANODE2,tile02,"X=19, Y=2"
+D70,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=2"
+D70,WP7113SURDK,2,ANODE2,tile02,"X=20, Y=2"
+D71,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=2"
+D71,WP7113SURDK,2,ANODE2,tile02,"X=21, Y=2"
+D72,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=2"
+D72,WP7113SURDK,2,ANODE2,tile02,"X=22, Y=2"
+D73,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=2"
+D73,WP7113SURDK,2,ANODE2,tile02,"X=23, Y=2"
+D74,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=3"
+D74,WP7113SURDK,2,ANODE3,tile00,"X=0, Y=3"
+D75,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=3"
+D75,WP7113SURDK,2,ANODE3,tile00,"X=1, Y=3"
+D76,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=3"
+D76,WP7113SURDK,2,ANODE3,tile00,"X=2, Y=3"
+D77,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=3"
+D77,WP7113SURDK,2,ANODE3,tile00,"X=3, Y=3"
+D78,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=3"
+D78,WP7113SURDK,2,ANODE3,tile00,"X=4, Y=3"
+D79,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=3"
+D79,WP7113SURDK,2,ANODE3,tile00,"X=5, Y=3"
+D80,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=3"
+D80,WP7113SURDK,2,ANODE3,tile00,"X=6, Y=3"
+D81,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=3"
+D81,WP7113SURDK,2,ANODE3,tile00,"X=7, Y=3"
+D82,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=3"
+D82,WP7113SURDK,2,ANODE3,tile01,"X=8, Y=3"
+D83,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=3"
+D83,WP7113SURDK,2,ANODE3,tile01,"X=9, Y=3"
+D84,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=3"
+D84,WP7113SURDK,2,ANODE3,tile01,"X=10, Y=3"
+D85,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=3"
+D85,WP7113SURDK,2,ANODE3,tile01,"X=11, Y=3"
+D86,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=3"
+D86,WP7113SURDK,2,ANODE3,tile01,"X=12, Y=3"
+D87,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=3"
+D87,WP7113SURDK,2,ANODE3,tile01,"X=13, Y=3"
+D88,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=3"
+D88,WP7113SURDK,2,ANODE3,tile01,"X=14, Y=3"
+D89,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=3"
+D89,WP7113SURDK,2,ANODE3,tile01,"X=15, Y=3"
+D90,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=3"
+D90,WP7113SURDK,2,ANODE3,tile02,"X=16, Y=3"
+D91,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=3"
+D91,WP7113SURDK,2,ANODE3,tile02,"X=17, Y=3"
+D92,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=3"
+D92,WP7113SURDK,2,ANODE3,tile02,"X=18, Y=3"
+D93,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=3"
+D93,WP7113SURDK,2,ANODE3,tile02,"X=19, Y=3"
+D94,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=3"
+D94,WP7113SURDK,2,ANODE3,tile02,"X=20, Y=3"
+D95,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=3"
+D95,WP7113SURDK,2,ANODE3,tile02,"X=21, Y=3"
+D96,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=3"
+D96,WP7113SURDK,2,ANODE3,tile02,"X=22, Y=3"
+D97,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=3"
+D97,WP7113SURDK,2,ANODE3,tile02,"X=23, Y=3"
+D98,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=4"
+D98,WP7113SURDK,2,ANODE4,tile00,"X=0, Y=4"
+D99,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=4"
+D99,WP7113SURDK,2,ANODE4,tile00,"X=1, Y=4"
+D100,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=4"
+D100,WP7113SURDK,2,ANODE4,tile00,"X=2, Y=4"
+D101,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=4"
+D101,WP7113SURDK,2,ANODE4,tile00,"X=3, Y=4"
+D102,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=4"
+D102,WP7113SURDK,2,ANODE4,tile00,"X=4, Y=4"
+D103,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=4"
+D103,WP7113SURDK,2,ANODE4,tile00,"X=5, Y=4"
+D104,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=4"
+D104,WP7113SURDK,2,ANODE4,tile00,"X=6, Y=4"
+D105,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=4"
+D105,WP7113SURDK,2,ANODE4,tile00,"X=7, Y=4"
+D106,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=4"
+D106,WP7113SURDK,2,ANODE4,tile01,"X=8, Y=4"
+D107,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=4"
+D107,WP7113SURDK,2,ANODE4,tile01,"X=9, Y=4"
+D108,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=4"
+D108,WP7113SURDK,2,ANODE4,tile01,"X=10, Y=4"
+D109,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=4"
+D109,WP7113SURDK,2,ANODE4,tile01,"X=11, Y=4"
+D110,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=4"
+D110,WP7113SURDK,2,ANODE4,tile01,"X=12, Y=4"
+D111,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=4"
+D111,WP7113SURDK,2,ANODE4,tile01,"X=13, Y=4"
+D112,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=4"
+D112,WP7113SURDK,2,ANODE4,tile01,"X=14, Y=4"
+D113,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=4"
+D113,WP7113SURDK,2,ANODE4,tile01,"X=15, Y=4"
+D114,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=4"
+D114,WP7113SURDK,2,ANODE4,tile02,"X=16, Y=4"
+D115,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=4"
+D115,WP7113SURDK,2,ANODE4,tile02,"X=17, Y=4"
+D116,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=4"
+D116,WP7113SURDK,2,ANODE4,tile02,"X=18, Y=4"
+D117,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=4"
+D117,WP7113SURDK,2,ANODE4,tile02,"X=19, Y=4"
+D118,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=4"
+D118,WP7113SURDK,2,ANODE4,tile02,"X=20, Y=4"
+D119,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=4"
+D119,WP7113SURDK,2,ANODE4,tile02,"X=21, Y=4"
+D120,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=4"
+D120,WP7113SURDK,2,ANODE4,tile02,"X=22, Y=4"
+D121,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=4"
+D121,WP7113SURDK,2,ANODE4,tile02,"X=23, Y=4"
+D122,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=5"
+D122,WP7113SURDK,2,ANODE5,tile00,"X=0, Y=5"
+D123,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=5"
+D123,WP7113SURDK,2,ANODE5,tile00,"X=1, Y=5"
+D124,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=5"
+D124,WP7113SURDK,2,ANODE5,tile00,"X=2, Y=5"
+D125,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=5"
+D125,WP7113SURDK,2,ANODE5,tile00,"X=3, Y=5"
+D126,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=5"
+D126,WP7113SURDK,2,ANODE5,tile00,"X=4, Y=5"
+D127,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=5"
+D127,WP7113SURDK,2,ANODE5,tile00,"X=5, Y=5"
+D128,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=5"
+D128,WP7113SURDK,2,ANODE5,tile00,"X=6, Y=5"
+D129,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=5"
+D129,WP7113SURDK,2,ANODE5,tile00,"X=7, Y=5"
+D130,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=5"
+D130,WP7113SURDK,2,ANODE5,tile01,"X=8, Y=5"
+D131,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=5"
+D131,WP7113SURDK,2,ANODE5,tile01,"X=9, Y=5"
+D132,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=5"
+D132,WP7113SURDK,2,ANODE5,tile01,"X=10, Y=5"
+D133,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=5"
+D133,WP7113SURDK,2,ANODE5,tile01,"X=11, Y=5"
+D134,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=5"
+D134,WP7113SURDK,2,ANODE5,tile01,"X=12, Y=5"
+D135,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=5"
+D135,WP7113SURDK,2,ANODE5,tile01,"X=13, Y=5"
+D136,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=5"
+D136,WP7113SURDK,2,ANODE5,tile01,"X=14, Y=5"
+D137,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=5"
+D137,WP7113SURDK,2,ANODE5,tile01,"X=15, Y=5"
+D138,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=5"
+D138,WP7113SURDK,2,ANODE5,tile02,"X=16, Y=5"
+D139,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=5"
+D139,WP7113SURDK,2,ANODE5,tile02,"X=17, Y=5"
+D140,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=5"
+D140,WP7113SURDK,2,ANODE5,tile02,"X=18, Y=5"
+D141,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=5"
+D141,WP7113SURDK,2,ANODE5,tile02,"X=19, Y=5"
+D142,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=5"
+D142,WP7113SURDK,2,ANODE5,tile02,"X=20, Y=5"
+D143,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=5"
+D143,WP7113SURDK,2,ANODE5,tile02,"X=21, Y=5"
+D144,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=5"
+D144,WP7113SURDK,2,ANODE5,tile02,"X=22, Y=5"
+D145,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=5"
+D145,WP7113SURDK,2,ANODE5,tile02,"X=23, Y=5"
+D146,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=6"
+D146,WP7113SURDK,2,ANODE6,tile00,"X=0, Y=6"
+D147,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=6"
+D147,WP7113SURDK,2,ANODE6,tile00,"X=1, Y=6"
+D148,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=6"
+D148,WP7113SURDK,2,ANODE6,tile00,"X=2, Y=6"
+D149,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=6"
+D149,WP7113SURDK,2,ANODE6,tile00,"X=3, Y=6"
+D150,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=6"
+D150,WP7113SURDK,2,ANODE6,tile00,"X=4, Y=6"
+D151,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=6"
+D151,WP7113SURDK,2,ANODE6,tile00,"X=5, Y=6"
+D152,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=6"
+D152,WP7113SURDK,2,ANODE6,tile00,"X=6, Y=6"
+D153,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=6"
+D153,WP7113SURDK,2,ANODE6,tile00,"X=7, Y=6"
+D154,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=6"
+D154,WP7113SURDK,2,ANODE6,tile01,"X=8, Y=6"
+D155,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=6"
+D155,WP7113SURDK,2,ANODE6,tile01,"X=9, Y=6"
+D156,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=6"
+D156,WP7113SURDK,2,ANODE6,tile01,"X=10, Y=6"
+D157,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=6"
+D157,WP7113SURDK,2,ANODE6,tile01,"X=11, Y=6"
+D158,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=6"
+D158,WP7113SURDK,2,ANODE6,tile01,"X=12, Y=6"
+D159,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=6"
+D159,WP7113SURDK,2,ANODE6,tile01,"X=13, Y=6"
+D160,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=6"
+D160,WP7113SURDK,2,ANODE6,tile01,"X=14, Y=6"
+D161,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=6"
+D161,WP7113SURDK,2,ANODE6,tile01,"X=15, Y=6"
+D162,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=6"
+D162,WP7113SURDK,2,ANODE6,tile02,"X=16, Y=6"
+D163,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=6"
+D163,WP7113SURDK,2,ANODE6,tile02,"X=17, Y=6"
+D164,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=6"
+D164,WP7113SURDK,2,ANODE6,tile02,"X=18, Y=6"
+D165,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=6"
+D165,WP7113SURDK,2,ANODE6,tile02,"X=19, Y=6"
+D166,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=6"
+D166,WP7113SURDK,2,ANODE6,tile02,"X=20, Y=6"
+D167,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=6"
+D167,WP7113SURDK,2,ANODE6,tile02,"X=21, Y=6"
+D168,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=6"
+D168,WP7113SURDK,2,ANODE6,tile02,"X=22, Y=6"
+D169,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=6"
+D169,WP7113SURDK,2,ANODE6,tile02,"X=23, Y=6"
+D170,WP7113SURDK,1,CATHODE0,tile00,"X=0, Y=7"
+D170,WP7113SURDK,2,ANODE7,tile00,"X=0, Y=7"
+D171,WP7113SURDK,1,CATHODE1,tile00,"X=1, Y=7"
+D171,WP7113SURDK,2,ANODE7,tile00,"X=1, Y=7"
+D172,WP7113SURDK,1,CATHODE2,tile00,"X=2, Y=7"
+D172,WP7113SURDK,2,ANODE7,tile00,"X=2, Y=7"
+D173,WP7113SURDK,1,CATHODE3,tile00,"X=3, Y=7"
+D173,WP7113SURDK,2,ANODE7,tile00,"X=3, Y=7"
+D174,WP7113SURDK,1,CATHODE4,tile00,"X=4, Y=7"
+D174,WP7113SURDK,2,ANODE7,tile00,"X=4, Y=7"
+D175,WP7113SURDK,1,CATHODE5,tile00,"X=5, Y=7"
+D175,WP7113SURDK,2,ANODE7,tile00,"X=5, Y=7"
+D176,WP7113SURDK,1,CATHODE6,tile00,"X=6, Y=7"
+D176,WP7113SURDK,2,ANODE7,tile00,"X=6, Y=7"
+D177,WP7113SURDK,1,CATHODE7,tile00,"X=7, Y=7"
+D177,WP7113SURDK,2,ANODE7,tile00,"X=7, Y=7"
+D178,WP7113SURDK,1,CATHODE8,tile01,"X=8, Y=7"
+D178,WP7113SURDK,2,ANODE7,tile01,"X=8, Y=7"
+D179,WP7113SURDK,1,CATHODE9,tile01,"X=9, Y=7"
+D179,WP7113SURDK,2,ANODE7,tile01,"X=9, Y=7"
+D180,WP7113SURDK,1,CATHODE10,tile01,"X=10, Y=7"
+D180,WP7113SURDK,2,ANODE7,tile01,"X=10, Y=7"
+D181,WP7113SURDK,1,CATHODE11,tile01,"X=11, Y=7"
+D181,WP7113SURDK,2,ANODE7,tile01,"X=11, Y=7"
+D182,WP7113SURDK,1,CATHODE12,tile01,"X=12, Y=7"
+D182,WP7113SURDK,2,ANODE7,tile01,"X=12, Y=7"
+D183,WP7113SURDK,1,CATHODE13,tile01,"X=13, Y=7"
+D183,WP7113SURDK,2,ANODE7,tile01,"X=13, Y=7"
+D184,WP7113SURDK,1,CATHODE14,tile01,"X=14, Y=7"
+D184,WP7113SURDK,2,ANODE7,tile01,"X=14, Y=7"
+D185,WP7113SURDK,1,CATHODE15,tile01,"X=15, Y=7"
+D185,WP7113SURDK,2,ANODE7,tile01,"X=15, Y=7"
+D186,WP7113SURDK,1,CATHODE16,tile02,"X=16, Y=7"
+D186,WP7113SURDK,2,ANODE7,tile02,"X=16, Y=7"
+D187,WP7113SURDK,1,CATHODE17,tile02,"X=17, Y=7"
+D187,WP7113SURDK,2,ANODE7,tile02,"X=17, Y=7"
+D188,WP7113SURDK,1,CATHODE18,tile02,"X=18, Y=7"
+D188,WP7113SURDK,2,ANODE7,tile02,"X=18, Y=7"
+D189,WP7113SURDK,1,CATHODE19,tile02,"X=19, Y=7"
+D189,WP7113SURDK,2,ANODE7,tile02,"X=19, Y=7"
+D190,WP7113SURDK,1,CATHODE20,tile02,"X=20, Y=7"
+D190,WP7113SURDK,2,ANODE7,tile02,"X=20, Y=7"
+D191,WP7113SURDK,1,CATHODE21,tile02,"X=21, Y=7"
+D191,WP7113SURDK,2,ANODE7,tile02,"X=21, Y=7"
+D192,WP7113SURDK,1,CATHODE22,tile02,"X=22, Y=7"
+D192,WP7113SURDK,2,ANODE7,tile02,"X=22, Y=7"
+D193,WP7113SURDK,1,CATHODE23,tile02,"X=23, Y=7"
+D193,WP7113SURDK,2,ANODE7,tile02,"X=23, Y=7"
+D194,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=8"
+D194,WP7113SURDK,2,ANODE8,tile10,"X=0, Y=8"
+D195,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=8"
+D195,WP7113SURDK,2,ANODE8,tile10,"X=1, Y=8"
+D196,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=8"
+D196,WP7113SURDK,2,ANODE8,tile10,"X=2, Y=8"
+D197,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=8"
+D197,WP7113SURDK,2,ANODE8,tile10,"X=3, Y=8"
+D198,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=8"
+D198,WP7113SURDK,2,ANODE8,tile10,"X=4, Y=8"
+D199,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=8"
+D199,WP7113SURDK,2,ANODE8,tile10,"X=5, Y=8"
+D200,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=8"
+D200,WP7113SURDK,2,ANODE8,tile10,"X=6, Y=8"
+D201,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=8"
+D201,WP7113SURDK,2,ANODE8,tile10,"X=7, Y=8"
+D202,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=8"
+D202,WP7113SURDK,2,ANODE8,tile11,"X=8, Y=8"
+D203,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=8"
+D203,WP7113SURDK,2,ANODE8,tile11,"X=9, Y=8"
+D204,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=8"
+D204,WP7113SURDK,2,ANODE8,tile11,"X=10, Y=8"
+D205,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=8"
+D205,WP7113SURDK,2,ANODE8,tile11,"X=11, Y=8"
+D206,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=8"
+D206,WP7113SURDK,2,ANODE8,tile11,"X=12, Y=8"
+D207,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=8"
+D207,WP7113SURDK,2,ANODE8,tile11,"X=13, Y=8"
+D208,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=8"
+D208,WP7113SURDK,2,ANODE8,tile11,"X=14, Y=8"
+D209,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=8"
+D209,WP7113SURDK,2,ANODE8,tile11,"X=15, Y=8"
+D210,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=8"
+D210,WP7113SURDK,2,ANODE8,tile12,"X=16, Y=8"
+D211,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=8"
+D211,WP7113SURDK,2,ANODE8,tile12,"X=17, Y=8"
+D212,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=8"
+D212,WP7113SURDK,2,ANODE8,tile12,"X=18, Y=8"
+D213,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=8"
+D213,WP7113SURDK,2,ANODE8,tile12,"X=19, Y=8"
+D214,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=8"
+D214,WP7113SURDK,2,ANODE8,tile12,"X=20, Y=8"
+D215,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=8"
+D215,WP7113SURDK,2,ANODE8,tile12,"X=21, Y=8"
+D216,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=8"
+D216,WP7113SURDK,2,ANODE8,tile12,"X=22, Y=8"
+D217,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=8"
+D217,WP7113SURDK,2,ANODE8,tile12,"X=23, Y=8"
+D218,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=9"
+D218,WP7113SURDK,2,ANODE9,tile10,"X=0, Y=9"
+D219,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=9"
+D219,WP7113SURDK,2,ANODE9,tile10,"X=1, Y=9"
+D220,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=9"
+D220,WP7113SURDK,2,ANODE9,tile10,"X=2, Y=9"
+D221,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=9"
+D221,WP7113SURDK,2,ANODE9,tile10,"X=3, Y=9"
+D222,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=9"
+D222,WP7113SURDK,2,ANODE9,tile10,"X=4, Y=9"
+D223,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=9"
+D223,WP7113SURDK,2,ANODE9,tile10,"X=5, Y=9"
+D224,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=9"
+D224,WP7113SURDK,2,ANODE9,tile10,"X=6, Y=9"
+D225,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=9"
+D225,WP7113SURDK,2,ANODE9,tile10,"X=7, Y=9"
+D226,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=9"
+D226,WP7113SURDK,2,ANODE9,tile11,"X=8, Y=9"
+D227,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=9"
+D227,WP7113SURDK,2,ANODE9,tile11,"X=9, Y=9"
+D228,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=9"
+D228,WP7113SURDK,2,ANODE9,tile11,"X=10, Y=9"
+D229,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=9"
+D229,WP7113SURDK,2,ANODE9,tile11,"X=11, Y=9"
+D230,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=9"
+D230,WP7113SURDK,2,ANODE9,tile11,"X=12, Y=9"
+D231,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=9"
+D231,WP7113SURDK,2,ANODE9,tile11,"X=13, Y=9"
+D232,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=9"
+D232,WP7113SURDK,2,ANODE9,tile11,"X=14, Y=9"
+D233,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=9"
+D233,WP7113SURDK,2,ANODE9,tile11,"X=15, Y=9"
+D234,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=9"
+D234,WP7113SURDK,2,ANODE9,tile12,"X=16, Y=9"
+D235,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=9"
+D235,WP7113SURDK,2,ANODE9,tile12,"X=17, Y=9"
+D236,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=9"
+D236,WP7113SURDK,2,ANODE9,tile12,"X=18, Y=9"
+D237,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=9"
+D237,WP7113SURDK,2,ANODE9,tile12,"X=19, Y=9"
+D238,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=9"
+D238,WP7113SURDK,2,ANODE9,tile12,"X=20, Y=9"
+D239,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=9"
+D239,WP7113SURDK,2,ANODE9,tile12,"X=21, Y=9"
+D240,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=9"
+D240,WP7113SURDK,2,ANODE9,tile12,"X=22, Y=9"
+D241,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=9"
+D241,WP7113SURDK,2,ANODE9,tile12,"X=23, Y=9"
+D242,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=10"
+D242,WP7113SURDK,2,ANODE10,tile10,"X=0, Y=10"
+D243,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=10"
+D243,WP7113SURDK,2,ANODE10,tile10,"X=1, Y=10"
+D244,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=10"
+D244,WP7113SURDK,2,ANODE10,tile10,"X=2, Y=10"
+D245,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=10"
+D245,WP7113SURDK,2,ANODE10,tile10,"X=3, Y=10"
+D246,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=10"
+D246,WP7113SURDK,2,ANODE10,tile10,"X=4, Y=10"
+D247,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=10"
+D247,WP7113SURDK,2,ANODE10,tile10,"X=5, Y=10"
+D248,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=10"
+D248,WP7113SURDK,2,ANODE10,tile10,"X=6, Y=10"
+D249,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=10"
+D249,WP7113SURDK,2,ANODE10,tile10,"X=7, Y=10"
+D250,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=10"
+D250,WP7113SURDK,2,ANODE10,tile11,"X=8, Y=10"
+D251,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=10"
+D251,WP7113SURDK,2,ANODE10,tile11,"X=9, Y=10"
+D252,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=10"
+D252,WP7113SURDK,2,ANODE10,tile11,"X=10, Y=10"
+D253,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=10"
+D253,WP7113SURDK,2,ANODE10,tile11,"X=11, Y=10"
+D254,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=10"
+D254,WP7113SURDK,2,ANODE10,tile11,"X=12, Y=10"
+D255,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=10"
+D255,WP7113SURDK,2,ANODE10,tile11,"X=13, Y=10"
+D256,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=10"
+D256,WP7113SURDK,2,ANODE10,tile11,"X=14, Y=10"
+D257,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=10"
+D257,WP7113SURDK,2,ANODE10,tile11,"X=15, Y=10"
+D258,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=10"
+D258,WP7113SURDK,2,ANODE10,tile12,"X=16, Y=10"
+D259,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=10"
+D259,WP7113SURDK,2,ANODE10,tile12,"X=17, Y=10"
+D260,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=10"
+D260,WP7113SURDK,2,ANODE10,tile12,"X=18, Y=10"
+D261,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=10"
+D261,WP7113SURDK,2,ANODE10,tile12,"X=19, Y=10"
+D262,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=10"
+D262,WP7113SURDK,2,ANODE10,tile12,"X=20, Y=10"
+D263,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=10"
+D263,WP7113SURDK,2,ANODE10,tile12,"X=21, Y=10"
+D264,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=10"
+D264,WP7113SURDK,2,ANODE10,tile12,"X=22, Y=10"
+D265,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=10"
+D265,WP7113SURDK,2,ANODE10,tile12,"X=23, Y=10"
+D266,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=11"
+D266,WP7113SURDK,2,ANODE11,tile10,"X=0, Y=11"
+D267,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=11"
+D267,WP7113SURDK,2,ANODE11,tile10,"X=1, Y=11"
+D268,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=11"
+D268,WP7113SURDK,2,ANODE11,tile10,"X=2, Y=11"
+D269,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=11"
+D269,WP7113SURDK,2,ANODE11,tile10,"X=3, Y=11"
+D270,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=11"
+D270,WP7113SURDK,2,ANODE11,tile10,"X=4, Y=11"
+D271,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=11"
+D271,WP7113SURDK,2,ANODE11,tile10,"X=5, Y=11"
+D272,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=11"
+D272,WP7113SURDK,2,ANODE11,tile10,"X=6, Y=11"
+D273,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=11"
+D273,WP7113SURDK,2,ANODE11,tile10,"X=7, Y=11"
+D274,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=11"
+D274,WP7113SURDK,2,ANODE11,tile11,"X=8, Y=11"
+D275,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=11"
+D275,WP7113SURDK,2,ANODE11,tile11,"X=9, Y=11"
+D276,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=11"
+D276,WP7113SURDK,2,ANODE11,tile11,"X=10, Y=11"
+D277,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=11"
+D277,WP7113SURDK,2,ANODE11,tile11,"X=11, Y=11"
+D278,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=11"
+D278,WP7113SURDK,2,ANODE11,tile11,"X=12, Y=11"
+D279,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=11"
+D279,WP7113SURDK,2,ANODE11,tile11,"X=13, Y=11"
+D280,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=11"
+D280,WP7113SURDK,2,ANODE11,tile11,"X=14, Y=11"
+D281,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=11"
+D281,WP7113SURDK,2,ANODE11,tile11,"X=15, Y=11"
+D282,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=11"
+D282,WP7113SURDK,2,ANODE11,tile12,"X=16, Y=11"
+D283,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=11"
+D283,WP7113SURDK,2,ANODE11,tile12,"X=17, Y=11"
+D284,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=11"
+D284,WP7113SURDK,2,ANODE11,tile12,"X=18, Y=11"
+D285,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=11"
+D285,WP7113SURDK,2,ANODE11,tile12,"X=19, Y=11"
+D286,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=11"
+D286,WP7113SURDK,2,ANODE11,tile12,"X=20, Y=11"
+D287,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=11"
+D287,WP7113SURDK,2,ANODE11,tile12,"X=21, Y=11"
+D288,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=11"
+D288,WP7113SURDK,2,ANODE11,tile12,"X=22, Y=11"
+D289,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=11"
+D289,WP7113SURDK,2,ANODE11,tile12,"X=23, Y=11"
+D290,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=12"
+D290,WP7113SURDK,2,ANODE12,tile10,"X=0, Y=12"
+D291,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=12"
+D291,WP7113SURDK,2,ANODE12,tile10,"X=1, Y=12"
+D292,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=12"
+D292,WP7113SURDK,2,ANODE12,tile10,"X=2, Y=12"
+D293,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=12"
+D293,WP7113SURDK,2,ANODE12,tile10,"X=3, Y=12"
+D294,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=12"
+D294,WP7113SURDK,2,ANODE12,tile10,"X=4, Y=12"
+D295,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=12"
+D295,WP7113SURDK,2,ANODE12,tile10,"X=5, Y=12"
+D296,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=12"
+D296,WP7113SURDK,2,ANODE12,tile10,"X=6, Y=12"
+D297,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=12"
+D297,WP7113SURDK,2,ANODE12,tile10,"X=7, Y=12"
+D298,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=12"
+D298,WP7113SURDK,2,ANODE12,tile11,"X=8, Y=12"
+D299,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=12"
+D299,WP7113SURDK,2,ANODE12,tile11,"X=9, Y=12"
+D300,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=12"
+D300,WP7113SURDK,2,ANODE12,tile11,"X=10, Y=12"
+D301,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=12"
+D301,WP7113SURDK,2,ANODE12,tile11,"X=11, Y=12"
+D302,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=12"
+D302,WP7113SURDK,2,ANODE12,tile11,"X=12, Y=12"
+D303,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=12"
+D303,WP7113SURDK,2,ANODE12,tile11,"X=13, Y=12"
+D304,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=12"
+D304,WP7113SURDK,2,ANODE12,tile11,"X=14, Y=12"
+D305,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=12"
+D305,WP7113SURDK,2,ANODE12,tile11,"X=15, Y=12"
+D306,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=12"
+D306,WP7113SURDK,2,ANODE12,tile12,"X=16, Y=12"
+D307,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=12"
+D307,WP7113SURDK,2,ANODE12,tile12,"X=17, Y=12"
+D308,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=12"
+D308,WP7113SURDK,2,ANODE12,tile12,"X=18, Y=12"
+D309,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=12"
+D309,WP7113SURDK,2,ANODE12,tile12,"X=19, Y=12"
+D310,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=12"
+D310,WP7113SURDK,2,ANODE12,tile12,"X=20, Y=12"
+D311,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=12"
+D311,WP7113SURDK,2,ANODE12,tile12,"X=21, Y=12"
+D312,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=12"
+D312,WP7113SURDK,2,ANODE12,tile12,"X=22, Y=12"
+D313,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=12"
+D313,WP7113SURDK,2,ANODE12,tile12,"X=23, Y=12"
+D314,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=13"
+D314,WP7113SURDK,2,ANODE13,tile10,"X=0, Y=13"
+D315,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=13"
+D315,WP7113SURDK,2,ANODE13,tile10,"X=1, Y=13"
+D316,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=13"
+D316,WP7113SURDK,2,ANODE13,tile10,"X=2, Y=13"
+D317,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=13"
+D317,WP7113SURDK,2,ANODE13,tile10,"X=3, Y=13"
+D318,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=13"
+D318,WP7113SURDK,2,ANODE13,tile10,"X=4, Y=13"
+D319,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=13"
+D319,WP7113SURDK,2,ANODE13,tile10,"X=5, Y=13"
+D320,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=13"
+D320,WP7113SURDK,2,ANODE13,tile10,"X=6, Y=13"
+D321,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=13"
+D321,WP7113SURDK,2,ANODE13,tile10,"X=7, Y=13"
+D322,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=13"
+D322,WP7113SURDK,2,ANODE13,tile11,"X=8, Y=13"
+D323,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=13"
+D323,WP7113SURDK,2,ANODE13,tile11,"X=9, Y=13"
+D324,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=13"
+D324,WP7113SURDK,2,ANODE13,tile11,"X=10, Y=13"
+D325,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=13"
+D325,WP7113SURDK,2,ANODE13,tile11,"X=11, Y=13"
+D326,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=13"
+D326,WP7113SURDK,2,ANODE13,tile11,"X=12, Y=13"
+D327,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=13"
+D327,WP7113SURDK,2,ANODE13,tile11,"X=13, Y=13"
+D328,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=13"
+D328,WP7113SURDK,2,ANODE13,tile11,"X=14, Y=13"
+D329,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=13"
+D329,WP7113SURDK,2,ANODE13,tile11,"X=15, Y=13"
+D330,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=13"
+D330,WP7113SURDK,2,ANODE13,tile12,"X=16, Y=13"
+D331,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=13"
+D331,WP7113SURDK,2,ANODE13,tile12,"X=17, Y=13"
+D332,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=13"
+D332,WP7113SURDK,2,ANODE13,tile12,"X=18, Y=13"
+D333,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=13"
+D333,WP7113SURDK,2,ANODE13,tile12,"X=19, Y=13"
+D334,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=13"
+D334,WP7113SURDK,2,ANODE13,tile12,"X=20, Y=13"
+D335,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=13"
+D335,WP7113SURDK,2,ANODE13,tile12,"X=21, Y=13"
+D336,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=13"
+D336,WP7113SURDK,2,ANODE13,tile12,"X=22, Y=13"
+D337,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=13"
+D337,WP7113SURDK,2,ANODE13,tile12,"X=23, Y=13"
+D338,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=14"
+D338,WP7113SURDK,2,ANODE14,tile10,"X=0, Y=14"
+D339,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=14"
+D339,WP7113SURDK,2,ANODE14,tile10,"X=1, Y=14"
+D340,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=14"
+D340,WP7113SURDK,2,ANODE14,tile10,"X=2, Y=14"
+D341,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=14"
+D341,WP7113SURDK,2,ANODE14,tile10,"X=3, Y=14"
+D342,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=14"
+D342,WP7113SURDK,2,ANODE14,tile10,"X=4, Y=14"
+D343,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=14"
+D343,WP7113SURDK,2,ANODE14,tile10,"X=5, Y=14"
+D344,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=14"
+D344,WP7113SURDK,2,ANODE14,tile10,"X=6, Y=14"
+D345,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=14"
+D345,WP7113SURDK,2,ANODE14,tile10,"X=7, Y=14"
+D346,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=14"
+D346,WP7113SURDK,2,ANODE14,tile11,"X=8, Y=14"
+D347,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=14"
+D347,WP7113SURDK,2,ANODE14,tile11,"X=9, Y=14"
+D348,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=14"
+D348,WP7113SURDK,2,ANODE14,tile11,"X=10, Y=14"
+D349,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=14"
+D349,WP7113SURDK,2,ANODE14,tile11,"X=11, Y=14"
+D350,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=14"
+D350,WP7113SURDK,2,ANODE14,tile11,"X=12, Y=14"
+D351,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=14"
+D351,WP7113SURDK,2,ANODE14,tile11,"X=13, Y=14"
+D352,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=14"
+D352,WP7113SURDK,2,ANODE14,tile11,"X=14, Y=14"
+D353,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=14"
+D353,WP7113SURDK,2,ANODE14,tile11,"X=15, Y=14"
+D354,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=14"
+D354,WP7113SURDK,2,ANODE14,tile12,"X=16, Y=14"
+D355,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=14"
+D355,WP7113SURDK,2,ANODE14,tile12,"X=17, Y=14"
+D356,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=14"
+D356,WP7113SURDK,2,ANODE14,tile12,"X=18, Y=14"
+D357,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=14"
+D357,WP7113SURDK,2,ANODE14,tile12,"X=19, Y=14"
+D358,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=14"
+D358,WP7113SURDK,2,ANODE14,tile12,"X=20, Y=14"
+D359,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=14"
+D359,WP7113SURDK,2,ANODE14,tile12,"X=21, Y=14"
+D360,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=14"
+D360,WP7113SURDK,2,ANODE14,tile12,"X=22, Y=14"
+D361,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=14"
+D361,WP7113SURDK,2,ANODE14,tile12,"X=23, Y=14"
+D362,WP7113SURDK,1,CATHODE0,tile10,"X=0, Y=15"
+D362,WP7113SURDK,2,ANODE15,tile10,"X=0, Y=15"
+D363,WP7113SURDK,1,CATHODE1,tile10,"X=1, Y=15"
+D363,WP7113SURDK,2,ANODE15,tile10,"X=1, Y=15"
+D364,WP7113SURDK,1,CATHODE2,tile10,"X=2, Y=15"
+D364,WP7113SURDK,2,ANODE15,tile10,"X=2, Y=15"
+D365,WP7113SURDK,1,CATHODE3,tile10,"X=3, Y=15"
+D365,WP7113SURDK,2,ANODE15,tile10,"X=3, Y=15"
+D366,WP7113SURDK,1,CATHODE4,tile10,"X=4, Y=15"
+D366,WP7113SURDK,2,ANODE15,tile10,"X=4, Y=15"
+D367,WP7113SURDK,1,CATHODE5,tile10,"X=5, Y=15"
+D367,WP7113SURDK,2,ANODE15,tile10,"X=5, Y=15"
+D368,WP7113SURDK,1,CATHODE6,tile10,"X=6, Y=15"
+D368,WP7113SURDK,2,ANODE15,tile10,"X=6, Y=15"
+D369,WP7113SURDK,1,CATHODE7,tile10,"X=7, Y=15"
+D369,WP7113SURDK,2,ANODE15,tile10,"X=7, Y=15"
+D370,WP7113SURDK,1,CATHODE8,tile11,"X=8, Y=15"
+D370,WP7113SURDK,2,ANODE15,tile11,"X=8, Y=15"
+D371,WP7113SURDK,1,CATHODE9,tile11,"X=9, Y=15"
+D371,WP7113SURDK,2,ANODE15,tile11,"X=9, Y=15"
+D372,WP7113SURDK,1,CATHODE10,tile11,"X=10, Y=15"
+D372,WP7113SURDK,2,ANODE15,tile11,"X=10, Y=15"
+D373,WP7113SURDK,1,CATHODE11,tile11,"X=11, Y=15"
+D373,WP7113SURDK,2,ANODE15,tile11,"X=11, Y=15"
+D374,WP7113SURDK,1,CATHODE12,tile11,"X=12, Y=15"
+D374,WP7113SURDK,2,ANODE15,tile11,"X=12, Y=15"
+D375,WP7113SURDK,1,CATHODE13,tile11,"X=13, Y=15"
+D375,WP7113SURDK,2,ANODE15,tile11,"X=13, Y=15"
+D376,WP7113SURDK,1,CATHODE14,tile11,"X=14, Y=15"
+D376,WP7113SURDK,2,ANODE15,tile11,"X=14, Y=15"
+D377,WP7113SURDK,1,CATHODE15,tile11,"X=15, Y=15"
+D377,WP7113SURDK,2,ANODE15,tile11,"X=15, Y=15"
+D378,WP7113SURDK,1,CATHODE16,tile12,"X=16, Y=15"
+D378,WP7113SURDK,2,ANODE15,tile12,"X=16, Y=15"
+D379,WP7113SURDK,1,CATHODE17,tile12,"X=17, Y=15"
+D379,WP7113SURDK,2,ANODE15,tile12,"X=17, Y=15"
+D380,WP7113SURDK,1,CATHODE18,tile12,"X=18, Y=15"
+D380,WP7113SURDK,2,ANODE15,tile12,"X=18, Y=15"
+D381,WP7113SURDK,1,CATHODE19,tile12,"X=19, Y=15"
+D381,WP7113SURDK,2,ANODE15,tile12,"X=19, Y=15"
+D382,WP7113SURDK,1,CATHODE20,tile12,"X=20, Y=15"
+D382,WP7113SURDK,2,ANODE15,tile12,"X=20, Y=15"
+D383,WP7113SURDK,1,CATHODE21,tile12,"X=21, Y=15"
+D383,WP7113SURDK,2,ANODE15,tile12,"X=21, Y=15"
+D384,WP7113SURDK,1,CATHODE22,tile12,"X=22, Y=15"
+D384,WP7113SURDK,2,ANODE15,tile12,"X=22, Y=15"
+D385,WP7113SURDK,1,CATHODE23,tile12,"X=23, Y=15"
+D385,WP7113SURDK,2,ANODE15,tile12,"X=23, Y=15"
+J2,5 V REGULATED IN,1,+5V,power,5 V supply
+J2,5 V REGULATED IN,2,GND,power,5 V supply
+C9,470 uF,1,+5V,power,Input bulk capacitance
+C9,470 uF,2,GND,power,Input bulk capacitance
+TP6,+5V,1,+5V,power,5 V supply
+TP7,GND,1,GND,power,5 V supply
+C10,100 nF,1,+5V,power,Place at U1
+C10,100 nF,2,GND,power,Place at U1
+C11,100 nF,1,+5V,power,Place at U2
+C11,100 nF,2,GND,power,Place at U2
+C12,100 nF,1,+5V,power,Place at U3
+C12,100 nF,2,GND,power,Place at U3
+C13,100 nF,1,+5V,power,Place at U4
+C13,100 nF,2,GND,power,Place at U4
+C14,100 nF,1,+5V,power,Place at U5
+C14,100 nF,2,GND,power,Place at U5
+C15,100 nF,1,+5V,power,Place at U6
+C15,100 nF,2,GND,power,Place at U6
+C16,100 nF,1,+5V,power,Place at U7
+C16,100 nF,2,GND,power,Place at U7
+C17,100 nF,1,+5V,power,Place at U8
+C17,100 nF,2,GND,power,Place at U8
+C18,100 nF,1,+5V,power,Place at U9
+C18,100 nF,2,GND,power,Place at U9
+C19,100 nF,1,+5V,power,Place at U10
+C19,100 nF,2,GND,power,Place at U10
+C20,100 nF,1,+5V,power,Place at U11
+C20,100 nF,2,GND,power,Place at U11
+C21,100 nF,1,+5V,power,Place at U12
+C21,100 nF,2,GND,power,Place at U12
+C22,100 nF,1,+5V,power,Place at U13
+C22,100 nF,2,GND,power,Place at U13
+C23,100 nF,1,+5V,power,Place at U14
+C23,100 nF,2,GND,power,Place at U14
+C24,100 nF,1,+5V,power,Place at U15
+C24,100 nF,2,GND,power,Place at U15
+C25,100 nF,1,+5V,power,Place at U16
+C25,100 nF,2,GND,power,Place at U16
+C26,100 nF,1,+5V,power,Place at U17
+C26,100 nF,2,GND,power,Place at U17
+C27,100 nF,1,+5V,power,Place at U18
+C27,100 nF,2,GND,power,Place at U18
+C28,100 nF,1,+5V,power,Place at U19
+C28,100 nF,2,GND,power,Place at U19
+C29,100 nF,1,+5V,power,Place at U20
+C29,100 nF,2,GND,power,Place at U20
+C30,100 nF,1,+5V,power,Place at U21
+C30,100 nF,2,GND,power,Place at U21
+C31,100 nF,1,+5V,power,Place at U22
+C31,100 nF,2,GND,power,Place at U22
+C32,100 nF,1,+5V,power,Place at U23
+C32,100 nF,2,GND,power,Place at U23
+C33,100 nF,1,+5V,power,Place at U24
+C33,100 nF,2,GND,power,Place at U24
+C34,100 nF,1,+5V,power,Place at U25
+C34,100 nF,2,GND,power,Place at U25
+C35,100 nF,1,+5V,power,Place at U26
+C35,100 nF,2,GND,power,Place at U26
+C36,100 nF,1,+5V,power,Place at U27
+C36,100 nF,2,GND,power,Place at U27
+C37,100 nF,1,+5V,power,Place at U28
+C37,100 nF,2,GND,power,Place at U28
+C38,100 nF,1,+5V,power,Place at U29
+C38,100 nF,2,GND,power,Place at U29
+C39,100 nF,1,+5V,power,Place at U30
+C39,100 nF,2,GND,power,Place at U30
+C40,100 nF,1,+5V,power,Place at U31
+C40,100 nF,2,GND,power,Place at U31
+C41,100 nF,1,+5V,power,Place at U32
+C41,100 nF,2,GND,power,Place at U32
+C42,100 nF,1,+5V,power,Place at U33
+C42,100 nF,2,GND,power,Place at U33
+C43,100 nF,1,+5V,power,Place at U34
+C43,100 nF,2,GND,power,Place at U34
+C44,100 nF,1,+5V,power,Place at U35
+C44,100 nF,2,GND,power,Place at U35
+C45,100 nF,1,+5V,power,Place at U36
+C45,100 nF,2,GND,power,Place at U36
+C46,100 nF,1,+5V,power,Place at U37
+C46,100 nF,2,GND,power,Place at U37
+C47,100 nF,1,+5V,power,Place at U38
+C47,100 nF,2,GND,power,Place at U38
+C48,100 nF,1,+5V,power,Place at U39
+C48,100 nF,2,GND,power,Place at U39
+C49,100 nF,1,+5V,power,Place at U40
+C49,100 nF,2,GND,power,Place at U40
+C50,100 nF,1,+5V,power,Place at U41
+C50,100 nF,2,GND,power,Place at U41
+C51,100 nF,1,+5V,power,Place at U42
+C51,100 nF,2,GND,power,Place at U42
+C52,100 nF,1,+5V,power,Place at U43
+C52,100 nF,2,GND,power,Place at U43
+C53,100 nF,1,+5V,power,Place at U44
+C53,100 nF,2,GND,power,Place at U44
+C54,100 nF,1,+5V,power,Place at U45
+C54,100 nF,2,GND,power,Place at U45
+C55,100 nF,1,+5V,power,Place at U46
+C55,100 nF,2,GND,power,Place at U46
+C56,100 nF,1,+5V,power,Place at U47
+C56,100 nF,2,GND,power,Place at U47
+C57,100 nF,1,+5V,power,Place at U48
+C57,100 nF,2,GND,power,Place at U48
+C58,100 nF,1,+5V,power,Place at U49
+C58,100 nF,2,GND,power,Place at U49
+C59,100 nF,1,+5V,power,Place at U50
+C59,100 nF,2,GND,power,Place at U50
+C60,100 nF,1,+5V,power,Place at U51
+C60,100 nF,2,GND,power,Place at U51
+C61,100 nF,1,+5V,power,Place at U52
+C61,100 nF,2,GND,power,Place at U52
+C62,100 nF,1,+5V,power,Place at U53
+C62,100 nF,2,GND,power,Place at U53
+C63,100 nF,1,+5V,power,Place at U54
+C63,100 nF,2,GND,power,Place at U54
+C64,100 nF,1,+5V,power,Place at U55
+C64,100 nF,2,GND,power,Place at U55
+C65,100 nF,1,+5V,power,Place at U56
+C65,100 nF,2,GND,power,Place at U56
+C66,100 nF,1,+5V,power,Place at U57
+C66,100 nF,2,GND,power,Place at U57
+C67,100 nF,1,+5V,power,Place at U58
+C67,100 nF,2,GND,power,Place at U58
+C68,100 nF,1,+5V,power,Place at U59
+C68,100 nF,2,GND,power,Place at U59
+C69,100 nF,1,+5V,power,Place at U60
+C69,100 nF,2,GND,power,Place at U60
+C70,100 nF,1,+5V,power,Place at U61
+C70,100 nF,2,GND,power,Place at U61
+C71,100 nF,1,+5V,power,Place at U62
+C71,100 nF,2,GND,power,Place at U62
+C72,100 nF,1,+5V,power,Place at U63
+C72,100 nF,2,GND,power,Place at U63
+C73,100 nF,1,+5V,power,Place at U64
+C73,100 nF,2,GND,power,Place at U64
+C74,100 nF,1,+5V,power,Place at U65
+C74,100 nF,2,GND,power,Place at U65
+C75,100 nF,1,+5V,power,Place at U66
+C75,100 nF,2,GND,power,Place at U66
